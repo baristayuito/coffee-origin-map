@@ -7,3 +7,4 @@
 - `data/weather.json`：NASA POWER と MET Norway（CC BY 4.0）。毎朝自動で更新
 - `map.js`：観測画面の地図、`draw.js`：観測盤と植物の図、`app.js`：画面
 - 地図：Natural Earth（world-atlas）、国旗：flag-icons（MIT）、描画：D3・topojson-client（ISC）、書体：Google Fonts（OFL）
+- `scripts/post_job.js`と`.github/workflows/post.yml`：毎日の投稿。火曜23:59に7日分を作り、毎朝送る。置き場は`posts`ブランチ。鍵はGitHubのSecretsだけに置く
