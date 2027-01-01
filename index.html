@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://baristayuito.github.io/coffee-origin-map/"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c1a21"><link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;600&family=Shippori+Mincho+B1:wght@500;700&family=Noto+Serif:wght@500&family=Noto+Serif+Ethiopic:wght@500&family=Noto+Serif+Devanagari:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;600&family=Shippori+Mincho+B1:wght@500;700&family=Noto+Serif:wght@500&family=Noto+Serif+Ethiopic:wght@500&family=Noto+Serif+Devanagari:wght@500&family=Noto+Serif+SC:wght@500&family=Noto+Serif+Thai:wght@500&family=Noto+Serif+Lao:wght@500&family=Noto+Naskh+Arabic:wght@500&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body>
 <div class="obs"><div class="in">
@@ -21,10 +21,10 @@
 <nav id="reg" aria-label="地図の範囲"><button data-r="w">世界</button><button data-r="af">アフリカ</button><button data-r="as">アジア</button><button data-r="la">中南米</button>
 <span class="z"><button data-z="1.7" aria-label="地図を大きく">+</button><button data-z="0.59" aria-label="地図を小さく">−</button></span><span id="ro"></span>
 <span class="key"><i class="kh"></i>収穫中<i class="kg"></i>育成中<i class="kn"></i>いま夜</span></nav>
-<figcaption><b>図1</b>　世界のコーヒー産地22か国と、いまの昼夜。破線は北緯25度と南緯25度。黄色い印は、いま太陽が真上にある場所。メルカトル図法。</figcaption></figure>
+<figcaption><strong class="lim">表示しているのは、収穫の時期などの情報を十分に読み取れた生産国だけです。載っていない国でも、コーヒーは作られています。</strong><b>図1</b>　世界のコーヒー産地30カ国と、いまの昼夜。日本は沖縄と小笠原など、中国は雲南省、アメリカはハワイを塗っています。破線は北緯25度と南緯25度。黄色い印は、いま太陽が真上にある場所。メルカトル図法。</figcaption></figure>
 </div></div>
 <main id="panel" class="in" aria-live="polite"></main>
 <script src="lib/d3.js"></script><script src="lib/topojson.js"></script>
-<script src="data/countries.js"></script><script src="data/calc.js"></script>
-<script src="draw.js"></script><script src="map.js"></script><script src="app.js"></script>
+<script src="data/countries.js"></script><script src="data/calc.js"></script><script src="data/origin.js"></script><script src="data/compare.js"></script>
+<script src="data/faq.js"></script><script src="draw.js"></script><script src="map.js"></script><script src="app.js"></script>
 </body></html>

@@ -52,7 +52,7 @@ const C={
  id:{n:'インドネシア',p:'ランプン',lang:'id',ln:'Indonesia',h:[['05-01','08-31']],hs:'merc',back:[9,11],note:'スマトラ島南部のロブスタの目安です。島によって時期が大きく違い、北スマトラのアラビカは10〜3月ごろに収穫するとした資料が多くあります。'},
  pg:{n:'パプアニューギニア',p:'高地',lang:'tpi',ln:'Papua Niugini',h:[['06-01','09-30'],['01-01','03-31',1]],hs:'merc',back:[6,8]}
 };
-const POS={mx:[16.5,-92.5],gt:[15,-90.9],sv:[13.8,-89.2],hn:[14.8,-87.4],ni:[13,-85.6],cr:[9.9,-84],pa:[8.7,-81.6],co:[5,-75.4],ec:[-2.5,-79],pe:[-7.5,-77.5],bo:[-16,-66.5],br:[-20.5,-46],cd:[-1.8,26.5],rw:[-1.2,30.2],bi:[-3.8,29.4],et:[7.2,38.5],ke:[.2,37.4],tz:[-5.5,36],in:[13.6,76],vn:[13,108.2],id:[-4.5,104],pg:[-6,144.5]};
+const POS={mx:[20,-99.5],gt:[15,-90.9],sv:[13.8,-89.2],hn:[14.8,-87.4],ni:[13,-85.6],cr:[9.9,-84],pa:[8.7,-81.6],co:[5,-75.4],ec:[-2.5,-79],pe:[-7.5,-77.5],bo:[-16,-66.5],br:[-20.5,-46],cd:[-3,23.5],rw:[-1.2,30.2],bi:[-3.8,29.4],et:[7.2,38.5],ke:[.2,37.4],tz:[-5.5,36],in:[13.6,76],vn:[13,108.2],id:[-4.5,104],pg:[-6,144.5]};
 // 現地の言葉。{p}=％ {x}=mm
 const L={
  es:{a:'Español',j:'スペイン語',t:'es',grow:'Las cerezas de café están creciendo. Llevan cerca del {p} % del camino hasta la cosecha.',harv:'Es época de cosecha. Ya se ha recogido cerca del {p} % del café.',b:['Recogido','Seco','Listo para embarcar'],rain:'Lluvia en 7 días: {x} mm',jp:'Cuándo llega más café a Japón',est:'Estimación'},

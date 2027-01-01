@@ -2,23 +2,23 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;600&family=Shippori+Mincho+B1:wght@500;700&display=block"><link rel="stylesheet" href="style.css">
 <style>html,body{width:540px;height:540px;overflow:hidden;background:var(--dark)}*{transition:none!important}
 .t{display:flex;justify-content:space-between;align-items:baseline;height:58px;padding:13px 20px 0;color:#e9f0f1}.t h1{font-size:25px}.t p{font-size:17px;color:#cfdde1}
-#plate{height:278px}.tag.on{padding:3px;background:#fff;outline:2px solid #0c1a21}.tag.on img{width:36px;height:27px}.jp{font-size:15px}
+#plate{height:262px}.tag.on{padding:3px;background:#fff;outline:2px solid #0c1a21}.tag.on img{width:36px;height:27px}.jp{font-size:15px}
 .k{display:flex;gap:18px;height:32px;align-items:center;padding:0 20px;color:#cfdde1;font-size:15px}.k i{display:inline-block;width:18px;height:12px;margin-right:7px}
-.b{background:var(--paper);height:172px;padding:14px 20px;display:grid;grid-template-columns:132px 1fr;gap:20px}.b>svg{width:132px;height:119px;align-self:center}
+.b{background:var(--paper);height:188px;padding:11px 20px;display:grid;grid-template-columns:132px 1fr;gap:20px}.b>svg{width:132px;height:119px;align-self:center}
 .n{display:flex;align-items:center;gap:10px;font:700 26px/1.2 var(--min);white-space:nowrap}.n img{width:36px;height:27px;object-fit:cover;outline:1px solid rgba(19,32,42,.25)}
 .q{display:flex;align-items:baseline;gap:10px;font-size:18px;padding-top:4px;white-space:nowrap}.q b{font-weight:300;font-size:50px;line-height:1.08}.q b i{font-style:normal;font-size:26px}.q b i:first-child{font-size:20px;padding-right:3px}.q b.j{font-size:33px;font-weight:600;line-height:54px}
 .l{position:relative;height:8px;background:#dde3e4;margin:2px 0 7px}.l u,.l b{position:absolute;top:0;height:8px;left:0}.l b{top:-4px;width:3px;height:16px;background:var(--ink);margin-left:-1px}
 .z{font-size:16px;line-height:1.45;white-space:nowrap}</style></head><body>
 <div class="t"><h1>産地観測図</h1><p id="d"></p></div>
 <div id="plate"><canvas id="cv"></canvas><svg id="lead"></svg><div id="tags"></div></div><div id="reg" hidden></div><span id="ro" hidden></span>
-<div class="k"><span><i class="kh"></i>収穫中</span><span><i class="kg"></i>育成中</span><span style="margin-left:auto">朝7時30分の昼と夜</span></div><div class="b" id="b"></div>
-<script src="lib/d3.js"></script><script src="lib/topojson.js"></script><script src="data/countries.js"></script><script src="data/calc.js"></script><script src="data/post.js"></script>
+<div class="k"><span><i class="kh"></i>収穫中</span><span><i class="kg"></i>育成中</span><span style="margin-left:auto"></span></div><div class="b" id="b"></div>
+<script src="lib/d3.js"></script><script src="lib/topojson.js"></script><script src="data/countries.js"></script><script src="data/calc.js"></script><script src="data/origin.js"></script><script src="data/compare.js"></script><script src="data/post.js"></script>
 <script>const Q=new URLSearchParams(location.search),T=utc(Q.get('d')),now=T-DAY+(22.5*36e5);Date.now=()=>now;let I={};const ST={};for(const c in C)ST[c]=status(C[c],T)</script>
 <script src="draw.js"></script><script src="map.js"></script>
 <script>(async()=>{I=(await(await fetch('data/imports.json')).json()).c;const c=Q.get('c'),o=post(c,T,I),s=o.s,w=word(s),h=s.k=='h',d=new Date(T),$=q=>document.querySelector(q);
 $('#d').textContent=`${d.getUTCFullYear()}年${d.getUTCMonth()+1}月${d.getUTCDate()}日（${'日月火水木金土'[d.getUTCDay()]}）`;
-const z=h?(s.proc[1]<3?'先に摘んだ実を乾かしている途中':`乾燥まで済んだ ${amt(s.proc[1])}、船に積める ${s.proc[2]<3?'これから':amt(s.proc[2])}`):`収穫は${month(s.s)}月ごろの見込み`;
-const im=I[c],few=o.season.k=='few',y=few?'日本に入る量は少なめ':!im.w?'日本へは、ほぼ一年中届く':o.season.k=='in'?`いま日本に多く入る時期（予測 ${im.w[0]}〜${im.w[1]}月）`:`日本に多く入るのは ${im.w[0]}〜${im.w[1]}月（予測）`;
-$('#b').innerHTML=art(h?(s.p>=97?7:5):o.f.i)+`<div><div class="n"><img src="flags/${c}.svg">${C[c].n}</div><div class="q">${h?(s.small?'小さな収穫':'摘み取り'):'育ち具合'}${w?`<b class="j">${w}</b>`:`<b><i>約</i>${r5(s.p)}<i>%</i></b>`}<span style="font-size:15px;color:var(--sub)">推定</span></div><div class="l"><u style="width:${s.p}%;background:${h?'var(--cherry)':'var(--leaf)'}"></u><b style="left:${s.p}%"></b></div><p class="z">${z}<br>${y}</p></div>`;
+let z=h?(s.proc[1]<3?'先に摘んだ実を乾かしている途中':`乾燥まで済んだ ${amt(s.proc[1])}、船に積める ${s.proc[2]<3?'これから':amt(s.proc[2])}`):`収穫は${month(s.s)}月ごろの見込み`;
+$('.k span:last-child').textContent=`${Object.values(ST).filter(x=>x.k=='h').length}カ国で収穫期`;const im=I[c]||{},fw=o.season.k=='few',y=c=='jp'?'取引量は沖縄で年に約4トン':fw?'日本に入る量は少ないか、年で変わる':!im.w?'日本へは、ほぼ一年中届く':o.season.k=='in'?`いま日本に多く入る時期（予測 ${im.w[0]}〜${im.w[1]}月）`:`日本に多く入るのは ${im.w[0]}〜${im.w[1]}月（予測）`;
+if(c=='jp')z=z.replace('船に積める','出荷できる');$('#b').innerHTML=art(h?(s.p>=97?7:5):o.f.i)+`<div><div class="n"><img src="flags/${c}.svg">${C[c].n}</div><div class="q">${h?(s.small?'小さな収穫':'摘み取り'):'育ち具合'}${w?`<b class="j">${w}</b>`:`<b><i>約</i>${r5(s.p)}<i>%</i></b>`}<span style="font-size:15px;color:var(--sub)">推定</span></div><div class="l"><u style="width:${s.p}%;background:${h?'var(--cherry)':'var(--leaf)'}"></u><b style="left:${s.p}%"></b></div><p class="z">${z}<br>${y}<br>畑の標高 ${O[c].e.map(v=>v.toLocaleString()).join('〜')}m${c=='jp'?'':'（日本は50〜300m）'}</p></div>`;
 await document.fonts.load('700 20px "Shippori Mincho B1"','産地');await document.fonts.ready;SEL=c;await mapInit();view(REG.w,0);full();
-const ov=[...document.querySelectorAll('.n,.q,.z')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.className);document.title=ov.length?'はみ出し '+ov:'OK';window.ready=document.title})()</script></body></html>
+const ov=[...document.querySelectorAll('.n,.q,.z')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.className);const nf=document.querySelectorAll('#tags .tag').length,al=Object.keys(C).length;document.title=ov.length?'はみ出し '+ov:nf<al?`国旗が${al-nf}枚たりない`:'OK';window.ready=document.title})()</script></body></html>

@@ -1,6 +1,6 @@
 // 海図ふうの地図（メルカトル図法・日本が中央）
 const PL=document.querySelector('#plate'),cv=document.querySelector('#cv'),cx=cv.getContext('2d'),TG=document.querySelector('#tags'),LD=document.querySelector('#lead');
-const NM={Mexico:'mx',Guatemala:'gt','El Salvador':'sv','Costa Rica':'cr',Panama:'pa',Ecuador:'ec',Peru:'pe',Bolivia:'bo',Honduras:'hn',Nicaragua:'ni',Colombia:'co',Brazil:'br','Dem. Rep. Congo':'cd',Rwanda:'rw',Burundi:'bi',Ethiopia:'et',Kenya:'ke',Tanzania:'tz',India:'in',Vietnam:'vn',Indonesia:'id','Papua New Guinea':'pg'};
+const NM={Mexico:'mx',Guatemala:'gt','El Salvador':'sv','Costa Rica':'cr',Panama:'pa',Ecuador:'ec',Peru:'pe',Bolivia:'bo',Honduras:'hn',Nicaragua:'ni',Colombia:'co',Brazil:'br','Dem. Rep. Congo':'cd',Rwanda:'rw',Burundi:'bi',Ethiopia:'et',Kenya:'ke',Tanzania:'tz',India:'in',Vietnam:'vn',Indonesia:'id','Papua New Guinea':'pg',Japan:'jp',China:'cn','United States of America':'us',Uganda:'ug',Yemen:'ye',Laos:'la',Thailand:'th',Jamaica:'jm'},PART={jp:q=>q[1]<29,us:q=>q[0]<-154&&q[1]<23};
 const PR=d3.geoMercator().rotate([-163,0]).scale(1000/(2*Math.PI)).translate([500,500]).precision(.3); // 1周=1000
 const X=lo=>PR([lo,0])[0],Y=la=>PR([163,la])[1];
 const REG={w:[-12,58,-31,-36],af:[8,24,54,-16],as:[66,30,156,-16],la:[-108,24,-34,-26]}; // 西,北,東,南
@@ -33,24 +33,24 @@ function neat(){ // 図のふち：経度と緯度の目盛りと数字
  const s=sun(Date.now()),z=K.apply(PR(s));if(z[0]>bx+8&&z[0]<VW-8&&z[1]>8&&z[1]<VH-by-8){cx.strokeStyle='#ffd98a';cx.lineWidth=1.2;cx.beginPath();cx.arc(z[0],z[1],4,0,7);for(let k=0;k<8;k++){const a=k*Math.PI/4;cx.moveTo(z[0]+7*Math.cos(a),z[1]+7*Math.sin(a));cx.lineTo(z[0]+10*Math.cos(a),z[1]+10*Math.sin(a))}cx.stroke();}}
 function label(){const sm=VW<600,fo=sm&&K.k<1.1,M=sm?4:10,ML=sm?4:54,MB=sm?20:30,box=[],pts=[];HIT=[];let h='',l='';
  const ls=Object.keys(C).map(c=>{const q=K.apply(PR([POS[c][1],POS[c][0]]));return{c,x:q[0],y:q[1]}}).filter(q=>q.x>ML&&q.x<VW-M&&q.y>M&&q.y<VH-MB);ls.forEach(q=>pts.push([q.x-3,q.y-3,q.x+3,q.y+3]));
- const j=K.apply(PR([138,36.5]));if(j[0]>20&&j[0]<VW-50&&j[1]>20&&j[1]<VH-20){box.push([j[0]-5,j[1]-11,j[0]+44,j[1]+11]);h+=`<span class="jp" style="left:${j[0]}px;top:${j[1]}px">日本</span>`;l+=`<circle cx="${j[0]}" cy="${j[1]}" r="3.5" style="fill:#fff"/>`}
  const hit=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],segs=[],cross=(a,b)=>{const o=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);return o(a[0],a[1],b[0])*o(a[0],a[1],b[1])<0&&o(b[0],b[1],a[0])*o(b[0],b[1],a[1])<0};
- ls.sort((a,b)=>(b.c==SEL)-(a.c==SEL)||((I[b.c]||{}).t25||0)-((I[a.c]||{}).t25||0));
- for(const q of ls){const on=fo&&q.c==SEL,w=on?42:fo?24:38+C[q.c].n.length*(sm?13:14.2),H=on?33:fo?19:24;let best=null;
-  for(const d of fo?[12,19,27,36]:[20,32,46,62,82,104]){for(let a=0;a<16&&!best;a++){const t=(q.c=='br'?0:-Math.PI/2)+(a%2?1:-1)*Math.ceil(a/2)*Math.PI/8,ux=Math.cos(t),uy=Math.sin(t),X0=q.x+ux*(d+w/2*Math.abs(ux)*.9),Y0=q.y+uy*(d*.8+H/2),r=[X0-w/2,Y0-H/2,X0+w/2,Y0+H/2];
-    if(r[0]<ML||r[1]<M||r[2]>VW-M||r[3]>VH-MB)continue;const R=[r[0]-3,r[1]-3,r[2]+3,r[3]+3];if(box.some(b=>hit(R,b))||pts.some(b=>hit(R,b)))continue;const sg=[[q.x,q.y],[X0,Y0]];if(segs.some(s=>cross(s,sg)))continue;
-    if(box.some(b=>d3.range(1,9).some(i=>{const px=q.x+(X0-q.x)*i/9,py=q.y+(Y0-q.y)*i/9;return px>b[0]&&px<b[2]&&py>b[1]&&py<b[3]})))continue;best={r,sg}}if(best)break}
+ ls.sort((a,b)=>(b.c==SEL)-(a.c==SEL)||(b.c=='jp')-(a.c=='jp')||((I[b.c]||{}).t25||0)-((I[a.c]||{}).t25||0));
+ cx.setTransform(1,0,0,1,0,0);const over=(r,c)=>[[.5,.5],[.1,.2],[.9,.2],[.1,.8],[.9,.8]].some(([u,v])=>{const p=K.invert([r[0]+(r[2]-r[0])*u,r[1]+(r[3]-r[1])*v]);return Object.keys(G.c).some(o=>o!=c&&cx.isPointInPath(G.c[o],p[0],p[1]))}); // 旗が、ほかの産地の上に載らないように
+ for(const q of ls){const on=fo&&q.c==SEL,w=on?42:fo?24:38+C[q.c].n.length*(sm?13:14.2),H=on?33:fo?19:24;let best=null;for(const[strict,own]of fo?[[1,1],[0,1],[0,0]]:[[1,0],[0,0]]){if(best)break;
+  for(const d of fo?[12,19,27,36,46,58,70,84]:[20,32,46,62,82,104,130,160,190]){for(let a=0;a<16&&!best;a++){const t=(q.c=='br'?0:-Math.PI/2)+(a%2?1:-1)*Math.ceil(a/2)*Math.PI/8,ux=Math.cos(t),uy=Math.sin(t),X0=q.x+ux*(d+w/2*Math.abs(ux)*.9),Y0=q.y+uy*(d*.8+H/2),r=[X0-w/2,Y0-H/2,X0+w/2,Y0+H/2];
+    if(r[0]<ML||r[1]<M||r[2]>VW-M||r[3]>VH-MB)continue;const R=[r[0]-3,r[1]-3,r[2]+3,r[3]+3];if(box.some(b=>hit(R,b))||pts.some(b=>hit(R,b)))continue;if(own&&over(r,q.c))continue;const sg=[[q.x,q.y],[X0,Y0]];if(strict&&segs.some(s=>cross(s,sg)))continue;
+    if(strict&&box.some(b=>d3.range(1,9).some(i=>{const px=q.x+(X0-q.x)*i/9,py=q.y+(Y0-q.y)*i/9;return px>b[0]&&px<b[2]&&py>b[1]&&py<b[3]})))continue;best={r,sg}}if(best)break}}
   if(best){box.push(best.r);segs.push(best.sg);l=`<line x1="${q.x}" y1="${q.y}" x2="${best.sg[1][0]}" y2="${best.sg[1][1]}"/>`+l;h+=`<button class="tag${fo?' fo':''}${q.c==SEL?' on':''}" data-c="${q.c}" aria-label="${C[q.c].n}" style="left:${best.r[0]}px;top:${best.r[1]}px"><img src="flags/${q.c}.svg" alt="">${fo?'':`<span>${C[q.c].n}</span>`}</button>`}
   l+=`<circle cx="${q.x}" cy="${q.y}" r="${sm?2.2:3}"/>`}
  TG.innerHTML=h;LD.innerHTML=l}
 function view(b,ms=650){const x0=X(b[0]),x1=X(b[2]),y0=Y(b[1]),y1=Y(b[3]),[a]=zm.scaleExtent(),k=Math.max(a,Math.min(40,.96*Math.min(VW/(x1-x0),VH/(y1-y0)))),t=d3.zoomIdentity.translate(VW/2-k*(x0+x1)/2,VH/2-k*(y0+y1)/2).scale(k),s=d3.select(cv);
  if(ms&&!matchMedia('(prefers-reduced-motion:reduce)').matches)s.transition().duration(ms).call(zm.transform,t,[VW/2,VH/2]);else s.call(zm.transform,t)}
 function region(r,ms){REGN=r;document.querySelectorAll('#reg [data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==r));view(REG[r],ms)}
-function focusC(c,ms){const[la,lo]=POS[c],d={br:30,in:20,id:20,cd:19,mx:18,pg:15,pe:18,et:15,tz:14,vn:15,co:15}[c]||(['rw','bi'].includes(c)?7:12);document.querySelectorAll('#reg [data-r]').forEach(b=>b.setAttribute('aria-pressed','false'));REGN=null;view([lo-d*1.5,la+d*.8,lo<0?Math.min(-18,lo+d*1.5):lo+d*1.5,la-d*.8],ms)}
+function focusC(c,ms){const[la,lo]=POS[c],d={br:30,in:20,id:20,cd:19,mx:18,pg:15,pe:18,et:15,tz:14,vn:15,co:15,jp:8,cn:15,us:6,ug:8,ye:10,la:10,th:12,jm:5}[c]||(['rw','bi'].includes(c)?7:12);document.querySelectorAll('#reg [data-r]').forEach(b=>b.setAttribute('aria-pressed','false'));REGN=null;view([lo-d*1.5,la+d*.8,lo<0?Math.min(-18,lo+d*1.5):lo+d*1.5,la-d*.8],ms)}
 function dusk(t){const s=sun(t),P=d3.geoPath(PR);night=[90,84,78].map(r=>new Path2D(P(d3.geoCircle().center([s[0]+180,-s[1]]).radius(r).precision(2)())))}
-async function mapInit(){const W=await fetch('data/world.json').then(r=>r.json()),P=d3.geoPath(PR),o=W.objects.countries;
+async function mapInit(){const[W,YN]=await Promise.all(['data/world.json','data/yunnan.json'].map(u=>fetch(u).then(r=>r.json()))),P=d3.geoPath(PR),o=W.objects.countries;
  G={land:new Path2D(P(topojson.merge(W,o.geometries.filter(g=>g.properties.name!='Antarctica')))),bor:new Path2D(P(topojson.mesh(W,o,(a,b)=>a!==b))),c:{}};G.f={};
- for(const f of topojson.feature(W,o).features){const c=NM[f.properties.name];if(c){G.c[c]=new Path2D(P(f));G.f[c]=f}}
+ for(const f of topojson.feature(W,o).features){const c=NM[f.properties.name];if(c){if(PART[c])f.geometry={type:'MultiPolygon',coordinates:f.geometry.coordinates.filter(p=>PART[c](d3.polygonCentroid(p[0])))};if(c=='cn')f.geometry=YN.geometry;G.c[c]=new Path2D(P(f));G.f[c]=f}}
  size();dusk(Date.now());d3.select(cv).call(zm).on('dblclick.zoom',null);
  cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect(),q=PR.invert(K.invert([e.clientX-r.left,e.clientY-r.top]));const c=Object.keys(G.f).find(c=>d3.geoContains(G.f[c],q));if(c)onPick(c)});
  TG.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)onPick(b.dataset.c)});
