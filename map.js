@@ -36,7 +36,7 @@ function label(){const sm=VW<600,fo=sm&&K.k<1.1,M=sm?4:10,ML=sm?4:54,MB=sm?20:30
  const j=K.apply(PR([138,36.5]));if(j[0]>20&&j[0]<VW-50&&j[1]>20&&j[1]<VH-20){box.push([j[0]-5,j[1]-11,j[0]+44,j[1]+11]);h+=`<span class="jp" style="left:${j[0]}px;top:${j[1]}px">日本</span>`;l+=`<circle cx="${j[0]}" cy="${j[1]}" r="3.5" style="fill:#fff"/>`}
  const hit=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],segs=[],cross=(a,b)=>{const o=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);return o(a[0],a[1],b[0])*o(a[0],a[1],b[1])<0&&o(b[0],b[1],a[0])*o(b[0],b[1],a[1])<0};
  ls.sort((a,b)=>(b.c==SEL)-(a.c==SEL)||((I[b.c]||{}).t25||0)-((I[a.c]||{}).t25||0));
- for(const q of ls){const w=fo?24:38+C[q.c].n.length*(sm?13:14.2),H=fo?19:24;let best=null;
+ for(const q of ls){const on=fo&&q.c==SEL,w=on?42:fo?24:38+C[q.c].n.length*(sm?13:14.2),H=on?33:fo?19:24;let best=null;
   for(const d of fo?[12,19,27,36]:[20,32,46,62,82,104]){for(let a=0;a<16&&!best;a++){const t=(q.c=='br'?0:-Math.PI/2)+(a%2?1:-1)*Math.ceil(a/2)*Math.PI/8,ux=Math.cos(t),uy=Math.sin(t),X0=q.x+ux*(d+w/2*Math.abs(ux)*.9),Y0=q.y+uy*(d*.8+H/2),r=[X0-w/2,Y0-H/2,X0+w/2,Y0+H/2];
     if(r[0]<ML||r[1]<M||r[2]>VW-M||r[3]>VH-MB)continue;const R=[r[0]-3,r[1]-3,r[2]+3,r[3]+3];if(box.some(b=>hit(R,b))||pts.some(b=>hit(R,b)))continue;const sg=[[q.x,q.y],[X0,Y0]];if(segs.some(s=>cross(s,sg)))continue;
     if(box.some(b=>d3.range(1,9).some(i=>{const px=q.x+(X0-q.x)*i/9,py=q.y+(Y0-q.y)*i/9;return px>b[0]&&px<b[2]&&py>b[1]&&py<b[3]})))continue;best={r,sg}}if(best)break}

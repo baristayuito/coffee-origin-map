@@ -22,4 +22,10 @@ function status(c,t){
  const pr=last&&proc(last);
  return{k:'g',p:Math.round(p),lo:Math.round(g(f2)),hi:Math.round(g(f1)),s:next.s,e:next.e,f1,f2,basis,bloom:t<(f1+f2)/2,after:pr&&pr[2]<97?pr:null}}
 const r5=v=>Math.round(v/5)*5;
-if(typeof module!=='undefined')module.exports={status,spans,picked,r5,utc,S3};
+const word=s=>s.k=='h'?(s.p<3?'始まり':s.p>=97?'ほぼ終わり':''):(s.p<3?'開花待ち':'');
+// 段階：開花から240日で収穫とした論文の日数（56・126・196日）を割合に直したもの
+const PH=[[.03,'開花','60〜69'],[56/240,'小さな実','70〜71'],[126/240,'実がふくらむ','73〜75'],[196/240,'豆がつまる','77〜79'],[1.01,'色づく','81〜85']];
+const phase=s=>s.k=='h'?{n:s.small?'小さな収穫':'収穫',b:'88',i:5}:s.p<3?{n:'開花の前後',b:'51〜69',i:0}:(i=>({n:PH[i][1],b:PH[i][2],i}))(PH.findIndex(p=>s.p/100<p[0]));
+const conf=s=>s.basis=='obs'?'高':s.basis=='cal'||s.basis=='flower'?'中':'低';
+const rng=s=>s.k=='h'?(s.basis=='obs'?[s.p,s.p]:[Math.max(0,s.p-15),Math.min(100,s.p+15)]):[s.lo,s.hi];
+if(typeof module!=='undefined')module.exports={status,spans,picked,r5,utc,S3,word,phase,conf,rng,DAY};

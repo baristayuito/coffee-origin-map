@@ -8,12 +8,7 @@ let T=today(),W={},WU='',I={},PT={},cur=null,loc=false;const ST={};
 const calc=()=>{T=today();for(const c in C)ST[c]=status(C[c],T)};calc();
 const RF=Object.keys(SRC),cite=(...k)=>`<sup>${k.map(x=>`<a href="${SRC[x][1]}" target="_blank" rel="noopener" aria-label="出典 ${SRC[x][0]}">[${RF.indexOf(x)+1}]</a>`).join('')}</sup>`;
 const src=k=>`<a href="${SRC[k][1]}" target="_blank" rel="noopener">${SRC[k][0]}</a>`,flag=c=>`<img class="fl" src="flags/${c}.svg" alt="">`;
-const day=c=>isDay(POS[c][0],POS[c][1],sun(Date.now())),word=s=>s.k=='h'?(s.p<3?'始まり':s.p>=97?'ほぼ終わり':''):(s.p<3?'開花待ち':'');
-// 段階：開花から240日で収穫とした論文の日数（56・126・196日）を割合に直したもの
-const PH=[[.03,'開花','60〜69'],[56/240,'小さな実','70〜71'],[126/240,'実がふくらむ','73〜75'],[196/240,'豆がつまる','77〜79'],[1.01,'色づく','81〜85']];
-const phase=s=>s.k=='h'?{n:s.small?'小さな収穫':'収穫',b:'88',i:5}:s.p<3?{n:'開花の前後',b:'51〜69',i:0}:(i=>({n:PH[i][1],b:PH[i][2],i}))(PH.findIndex(p=>s.p/100<p[0]));
-const conf=s=>s.basis=='obs'?'高':s.basis=='cal'||s.basis=='flower'?'中':'低';
-const rng=s=>s.k=='h'?(s.basis=='obs'?[s.p,s.p]:[Math.max(0,s.p-15),Math.min(100,s.p+15)]):[s.lo,s.hi];
+const day=c=>isDay(POS[c][0],POS[c][1],sun(Date.now()));
 const co=c=>{const[a,b]=PT[c]||[0,0];return`${a>=0?'北緯':'南緯'}${Math.abs(a).toFixed(1)}° ${b>=0?'東経':'西経'}${Math.abs(b).toFixed(1)}°`};
 function head(){const d=new Date(T),k=Object.keys(C),h=k.filter(c=>ST[c].k=='h').length,n=Math.round((T-Date.UTC(d.getUTCFullYear(),0,1))/DAY)+1;
  $('#date').textContent=`${d.getUTCFullYear()}年${md(T)}`;$('#date').title=`この年の${n}日目`;$('#time').textContent=hm('Asia/Tokyo');$('#utc').textContent=hm('UTC');
