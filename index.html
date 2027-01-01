@@ -1,0 +1,27 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>産地観測図｜コーヒー哲学研究所</title>
+<meta name="description" content="いつか飲む1杯が、いまどこで育っているか。世界のコーヒー産地の、収穫までの進み具合と旬が分かる地図です。">
+<meta property="og:title" content="産地観測図｜コーヒー哲学研究所">
+<meta property="og:description" content="いつか飲む1杯が、いまどこで育っているか。国を押すと、収穫までの進み具合と旬が分かります。">
+<meta property="og:image" content="https://baristayuito.github.io/coffee-origin-map/ogp.png">
+<meta property="og:url" content="https://baristayuito.github.io/coffee-origin-map/"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f2eee3"><link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Serif:wght@500&family=Noto+Serif+Ethiopic:wght@500&family=Noto+Serif+Devanagari:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+ <div class="ttl0"><p>コーヒー哲学研究所</p><h1>産地観測図</h1></div>
+ <p class="now" id="now"></p>
+ <p class="clock"><span id="date"></span><b id="time"></b></p>
+</header>
+<figure id="plate"><canvas id="cv" aria-hidden="true"></canvas><svg id="lead" aria-hidden="true"></svg><div id="tags"></div></figure>
+<nav id="reg" aria-label="地図の範囲"><button data-r="w">世界</button><button data-r="af">アフリカ</button><button data-r="as">アジア</button><button data-r="la">中南米</button>
+<span class="z"><button data-z="1.7" aria-label="地図を大きく">+</button><button data-z="0.59" aria-label="地図を小さく">−</button></span>
+<span class="key"><i class="kh"></i>収穫中<i class="kg"></i>育成中<i class="kn"></i>いま夜</span></nav>
+<main id="panel" aria-live="polite"></main>
+<script src="lib/d3.js"></script><script src="lib/topojson.js"></script>
+<script src="data/countries.js"></script><script src="data/calc.js"></script>
+<script src="draw.js"></script><script src="map.js"></script><script src="app.js"></script>
+</body></html>
