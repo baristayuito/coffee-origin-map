@@ -5,5 +5,5 @@
 - `data/calc.js`：進み具合の計算（推定）
 - `data/imports.json`：財務省貿易統計（0901.11-000）を加工した月別の割合
 - `data/weather.json`：NASA POWER と MET Norway（CC BY 4.0）。毎朝自動で更新
-- `map.js`：海図ふうの地図、`draw.js`：観測盤と植物の図、`app.js`：画面
+- `map.js`：観測画面の地図、`draw.js`：観測盤と植物の図、`app.js`：画面
 - 地図：Natural Earth（world-atlas）、国旗：flag-icons（MIT）、描画：D3・topojson-client（ISC）、書体：Google Fonts（OFL）

@@ -1,5 +1,14 @@
 // 国ごとの暦・根拠・話題。日付はMM-DD。推定の計算は calc.js
 const SRC={
+ bbch:['León-Burgosほか「Flowering and Fruiting of Coffea arabica L.」Plants, 2025','https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12608170/'],
+ pow:['NASA POWER（気温T2M、衛星雨量IMERG）','https://power.larc.nasa.gov/'],
+ met:['ノルウェー気象局 MET Norway（CC BY 4.0）','https://api.met.no/'],
+ mof:['財務省貿易統計 品目0901.11-000（加工して作成）','https://www.customs.go.jp/toukei/info/'],
+ dry:['Perfect Daily Grind「A Guide To Coffee Drying」','https://perfectdailygrind.com/2020/11/a-guide-to-coffee-drying/'],
+ rest:['Cafe Imports「Harvest」','https://www.cafeimports.com/europe/harvest'],
+ pace:['Home Grounds「Coffee Harvest Calendar」','https://www.homegrounds.co/coffee-harvest-calendar/'],
+ suc:['Sucafina（2026年1月28日）','https://sucafina.com/apac/news/cam-crop-progression-update-2025-26'],
+ ne:['Natural Earth（国境・海岸線）','https://www.naturalearthdata.com/'],
  merc:['Mercanta「Coffee Seasonality」','https://coffeehunter.com/coffee-seasonality/'],
  cnn:['CNN Brasil（2026年9月22日）','https://www.cnnbrasil.com.br/agro/cafe-do-brasil-apresenta/'],
  sen:['ペルー気象水文局SENAMHI（2025年9月）','https://www.senamhi.gob.pe/load/file/02952SENA-179.pdf'],

@@ -5,7 +5,7 @@ function sun(t){ // 太陽がま上にある地点 [経度,緯度]
  const ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l))/DEG,dec=Math.asin(Math.sin(e)*Math.sin(l))/DEG,gm=(18.697374558+24.06570982441908*d)*15;
  return[(((ra-gm)%360)+540)%360-180,dec]}
 const isDay=(lat,lon,s)=>Math.sin(lat*DEG)*Math.sin(s[1]*DEG)+Math.cos(lat*DEG)*Math.cos(s[1]*DEG)*Math.cos((lon-s[0])*DEG)>-.0145;
-const sky=d=>d?'<svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="2.6" fill="#1c2a30"/><g stroke="#1c2a30" stroke-width="1">'+[0,45,90,135].map(a=>`<path d="M6 .3v1.6M6 10.1v1.6" transform="rotate(${a} 6 6)"/>`).join('')+'</g></svg>':'<svg viewBox="0 0 12 12"><path d="M8.6 9.9A5 5 0 0 1 6.2 .8 5.2 5.2 0 1 0 11 8.3a5 5 0 0 1-2.4 1.6z" fill="#1c2a30"/></svg>';
+const sky=d=>d?'<svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="2.6" fill="currentColor"/><g stroke="currentColor" stroke-width="1">'+[0,45,90,135].map(a=>`<path d="M6 .3v1.6M6 10.1v1.6" transform="rotate(${a} 6 6)"/>`).join('')+'</g></svg>':'<svg viewBox="0 0 12 12"><path d="M8.6 9.9A5 5 0 0 1 6.2 .8 5.2 5.2 0 1 0 11 8.3a5 5 0 0 1-2.4 1.6z" fill="currentColor"/></svg>';
 let uid=0;
 function cherry(x,y,r,c,hi){const i='c'+uid++;return`<defs><radialGradient id="${i}" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="${hi}"/><stop offset=".5" stop-color="${c}"/><stop offset="1" stop-color="${d3.color(c).darker(1.3)}"/></radialGradient><clipPath id="${i}k"><ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*1.1}"/></clipPath></defs>
 <ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*1.1}" fill="url(#${i})" stroke="${INK}" stroke-width="1"/>
@@ -39,15 +39,15 @@ function dial(c,s,im,T,lab,big){
  o+=`<circle cx="200" cy="200" r="192" fill="none" stroke="${INK}" stroke-width="1.400"/><circle cx="200" cy="200" r="181" fill="none" stroke="${INK}" stroke-width=".6"/>`;
  for(let k=0;k<12;k++)for(let j=0;j<6;j++){const p=(Date.UTC(2027,k,1+j*5)-Date.UTC(2027,0,1))/864e5/365,[x,y]=pol(192,p),[u,v]=pol(j?186:173,p);o+=`<path d="M${x} ${y}L${u} ${v}" stroke="${INK}" stroke-width="${j?.6:1.1}"/>`}
  const mi=new Date(T).getUTCMonth();
- for(let k=0;k<12;k++){const[x,y]=pol(164,(k+.5)/12);o+=`<text x="${x}" y="${+y+6}" text-anchor="middle" font-size="18" ${k==mi?'font-weight="500"':'opacity=".72"'}>${k+1}</text>`}
+ for(let k=0;k<12;k++){const[x,y]=pol(164,(k+.5)/12);o+=`<text x="${x}" y="${+y+6}" text-anchor="middle" font-size="15" ${k==mi?'font-weight="600"':'opacity=".72"'}>${k+1}</text>`}
  o+='<circle cx="200" cy="200" r="151" fill="none" stroke="#1c2a30" stroke-width=".6"/><circle cx="200" cy="200" r="129" fill="none" stroke="#1c2a30" stroke-width=".6"/><g transform="translate(200 200)">';
  for(let k=0;k<N;k++){const a=doy(gs+span*k/N),b=doy(gs+span*(k+1)/N);o+=`<path d="${band(f?131:135,f?149:145,a,b+.0006)}" fill="${col(k/N)}"/>`}
  for(const[a,b,sm]of hv)o+=`<path d="${band(sm?136:129,sm?144:151,doy(a),doy(b))}" fill="${sm?'#dfa192':'url(#ht)'}" stroke="${INK}" stroke-width=".9"/>`;
  o+='</g>';
  if(f){const n=Math.max(3,Math.round((f[1]-f[0])/DAY/9));for(let k=0;k<n;k++){const[x,y]=pol(140,doy(f[0]+(f[1]-f[0])*(k+.5)/n));o+=flower(+x,+y,.43,k*31)}}
  if(im){const mx=Math.max(...im.m),w=im.w,few=im.t25<160,inn=i=>!few&&w&&(w[0]<=w[1]?i>=w[0]&&i<=w[1]:i>=w[0]||i<=w[1]);o+='<circle cx="200" cy="200" r="90" fill="none" stroke="#1c2a30" stroke-width=".6"/><g transform="translate(200 200)">';
-  im.m.forEach((v,i)=>{o+=`<path d="${band(90,90+33*v/mx,(i+.1)/12,(i+.9)/12)}" fill="${inn(i+1)?'#1f4354':(w||few)?'#a9b7b8':'#6f8994'}"/>`});o+='</g>'}
+  im.m.forEach((v,i)=>{o+=`<path d="${band(90,90+33*v/mx,(i+.1)/12,(i+.9)/12)}" fill="${inn(i+1)?'#1c6a94':(w||few)?'#b4c6cf':'#6b9ab4'}"/>`});o+='</g>'}
  const t=doy(T),[x,y]=pol(200,t),[u,v]=pol(84,t);
- o+=`<path d="M${x} ${y}L${u} ${v}" stroke="#f2eee3" stroke-width="5"/><path d="M${x} ${y}L${u} ${v}" stroke="${INK}" stroke-width="1.800"/><g transform="rotate(${t*360} 200 200)"><path d="M200 9L194-4H206z" fill="${INK}"/><circle cx="200" cy="116" r="3.500" fill="${INK}"/></g>`;
- o+=`<text class="j" x="200" y="166" text-anchor="middle" font-size="15">${lab}</text>`+(typeof big=='number'?`<text x="${big>=100?196:194}" y="228" text-anchor="middle" font-size="70">${big}<tspan font-size="30" dx="2">%</tspan></text>`:`<text class="j" x="200" y="214" text-anchor="middle" font-size="25">${big}</text>`);
+ o+=`<path d="M${x} ${y}L${u} ${v}" stroke="#fbfbf9" stroke-width="5"/><path d="M${x} ${y}L${u} ${v}" stroke="${INK}" stroke-width="1.800"/><g transform="rotate(${t*360} 200 200)"><path d="M200 9L194-4H206z" fill="${INK}"/><circle cx="200" cy="116" r="3.500" fill="${INK}"/></g>`;
+ o+=`<text class="j" x="200" y="166" text-anchor="middle" font-size="15">${lab}</text>`+(typeof big=='number'?`<text x="${big>=100?196:194}" y="228" text-anchor="middle" font-size="66" font-weight="300">${big}<tspan font-size="26" dx="3">%</tspan></text>`:`<text class="j" x="200" y="214" text-anchor="middle" font-size="25">${big}</text>`);
  return`<svg class="dial" viewBox="-2 -8 404 408" role="img" aria-label="1年を1周で表した図。針は今日。">${o}</svg>`}
