@@ -48,10 +48,10 @@ function list(){cur=SEL=null;loc=false;const g=k=>Object.keys(C).filter(c=>ST[c]
  <tr><td>気温${cite('pow')}</td><td>実績</td><td>${x.obs?ymd(x.obs.to):'未計測'}</td><td>毎日</td></tr><tr><td>5日間の天気${cite('met')}</td><td>予報</td><td>${x.fc?md(Date.parse(x.fc.issued)+324e5)+'発表':'未計測'}</td><td>毎日</td></tr>
  <tr><td>衛星雨量${cite('pow')}</td><td>実績（確定）</td><td>${x.r90?ymd(x.r90.to):'未計測'}</td><td>確定のつど</td></tr><tr><td>日本の輸入量${cite('mof')}</td><td>実績</td><td>2025年12月</td><td>年1回</td></tr><tr><td>収穫と開花の時期${cite('merc')}</td><td>例年の目安</td><td>―</td><td>年1回</td></tr></tbody></table></div>
  <button class="btn" data-csv>今日の観測表をダウンロード（CSV）</button><p class="nt">日本の生産量は全国の統計が見つからず、沖縄の取引量（沖縄コーヒー協会、2025年度）を使っています。ほかの国は国連食糧農業機関の2024年の数字です。</p></div>
- <div class="sec"><h2>よくある質問</h2><div class="faq">${FAQ().map(([q,a,s])=>`<details><summary>${q}</summary><p>${a}${s?cite(...s):''}</p></details>`).join('')}</div></div>
+ <div class="sec"><h2>よくある質問</h2><div class="faq">${FAQ().map(([q,a,s])=>`<details><summary>${q}</summary><p>${a}${s?cite(...s):''}</p></details>`).join('')}</div><div id="wishbox"></div></div>
  <div class="sec"><h2>出典</h2><ol class="rf">${RF.map(k=>`<li>${src(k)}</li>`).join('')}</ol><p class="nt">国旗：flag-icons（MIT）</p></div>
  <div class="sec"><h2>改訂の記録</h2><div class="scr"><table><tbody><tr><th>第3版</th><td>2027年1月2日</td><td>日本、中国、ラオス、タイ、ウガンダ、イエメン、ジャマイカ、アメリカ（ハワイ）を追加。畑の標高、品種、精製と、日本との比較を追加。</td></tr><tr><th>第2版</th><td>2027年1月2日</td><td>実の段階を研究の日数に合わせた。収穫暦、検証の図、方法、出典番号を追加。直近7日の雨は、データの偏りが見つかったため取り下げ、確定した衛星雨量に替えた。</td></tr><tr><th>第1版</th><td>2027年1月2日</td><td>公開</td></tr></tbody></table></div></div>
- <div class="join"><h2>この図を、一緒に正確にする</h2><p>数字の間違いや、産地からの新しい知らせに気づいたら、研究所のDiscordで教えてください。確かめたうえで反映し、改訂の記録に残します。</p></div>`}
+ <div class="join"><h2>この図を、一緒に正確にする</h2><p>数字の間違いや、産地からの新しい知らせに気づいたら、研究所のDiscordで教えてください。確かめたうえで反映し、改訂の記録に残します。</p></div>`;wishMount()}
 // 畑の標高の図
 const EH=2700;
 function elevAll(){const o=Object.keys(C).sort((a,b)=>O[a].e[1]-O[b].e[1]),L=118,W=560,x=v=>L+v*(W-L-12)/EH,h=21,H=o.length*h+46;
