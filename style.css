@@ -40,3 +40,9 @@ h2{font-size:31px}.sec{padding-top:64px}.hd,li button{display:grid;grid-template
 .el{width:100%;display:block}.el text{font-family:var(--num);font-size:12px;fill:var(--sub)}.el .d{fill:var(--ink);font-weight:600}.facts li{padding:12px 0;font-size:15px;line-height:1.7}.facts b{font-weight:600}
 .lim{display:block;font-weight:600;color:#e9f0f1;font-size:14px;padding-bottom:6px}
 .faq{border-top:1px solid var(--ink);margin-top:14px;max-width:860px}.faq details{border-bottom:1px solid var(--rule)}.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;padding:12px 0;font-weight:600;line-height:1.55}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"＋";font-weight:400;flex:none}.faq details[open] summary::after{content:"−"}.faq p{padding:0 32px 18px 0;text-wrap:pretty}
+
+/* 地域のボタン：枠をつけ、選んでいる所は白地にする */
+#reg .rl{width:100%;font-size:14px;font-weight:600;color:#e9f0f1;padding:12px 0 8px}#reg .rb{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;padding-bottom:12px}
+#reg .rb button{min-height:50px;border:1.5px solid #7f99a2;border-radius:6px;color:#fff;font-size:15px;font-weight:600;text-align:center;white-space:nowrap}#reg .rb button::after{content:none}#reg .rb button:active{background:#2b4754}#reg .rb button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0c1a21}
+@media(hover:hover){#reg .rb button:not([aria-pressed=true]):hover{background:#22404d}}
+@media(min-width:900px){#reg .rl{width:auto;padding:14px 0}#reg .rb{width:auto;grid-template-columns:repeat(4,112px);padding:12px 0}#reg .rb button{font-size:16px}}
