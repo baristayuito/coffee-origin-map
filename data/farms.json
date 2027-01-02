@@ -1,0 +1,5611 @@
+{
+ "cr": {
+  "note": "地域は、コスタリカのコーヒー機関が新しく決めた7つの区分です（出典2）。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Costa Rica 2026」（品評会の公式結果）",
+    "https://allianceforcoffeeexcellence.org/costa-rica-2026/"
+   ],
+   [
+    "El Financiero「Tres Ríos desaparece del mapa de las regiones cafetaleras」（産地の区分の変更）",
+    "https://www.elfinancierocr.com/economia-y-politica/tres-rios-desaparece-del-mapa-de-las-regiones/YPE3AYVL7JHVFOHPLYZM3VWHQM/story/"
+   ],
+   [
+    "Ozone Coffee「Costa Rica Don Mayo La Ladera Honey」",
+    "https://ozonecoffee.co.uk/blogs/in-my-mug-episodes/876"
+   ],
+   [
+    "Ozone Coffee「Los Hermanos Aguilera」",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-hermanos-aguilera"
+   ],
+   [
+    "Ozone Coffee「Francisco Mena」",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-francisco-mena"
+   ],
+   [
+    "Ozone Coffee「Carlos Arrieta & Family」",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-arbar-micromill"
+   ],
+   [
+    "PT’s Coffee「Brumas del Zurquí Villa Sarchi Honey」",
+    "https://ptscoffee.com/products/bdz-villa-sarchi-honey"
+   ],
+   [
+    "Sustainable Harvest「Las Lajas」",
+    "https://www.sustainableharvest.com/las-lajas"
+   ],
+   [
+    "Mercanta「Aquiares Estate」",
+    "https://coffeehunter.com/coffee/aquiares-estate/"
+   ],
+   [
+    "Rainforest Alliance「Regenerative Coffee Farming in Costa Rica」",
+    "https://www.rainforest-alliance.org/in-the-field/regenerative-coffee-farming-in-costa-rica-now-and-into-the-future"
+   ],
+   [
+    "Andytown「Café Rivense Del Chirripó」",
+    "https://andytownsf.com/blogs/news/honey-coffees-and-cafe-rivense-del-chirripo-in-costa-rica"
+   ],
+   [
+    "Aquiares（農園の公式サイト）",
+    "https://aquiares.com/"
+   ],
+   [
+    "Volcán Azul（農園の公式サイト）",
+    "https://www.volcanazul.com/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ロス・サントス",
+    "la": "Los Santos",
+    "old": "旧タラス",
+    "items": [
+     {
+      "n": "ドン・マヨ",
+      "l": "Don Mayo",
+      "t": "精製所",
+      "role": "農園主",
+      "o": "パブロ・ボニージャ",
+      "ol": "Pablo Bonilla",
+      "p": "h",
+      "k": 3,
+      "f": [
+       [
+        "ラ・ラデラ農園",
+        "1,850〜1,900m／カトゥアイ、カトゥーラ"
+       ]
+      ],
+      "d": "2003年にエクトル・ボニージャと息子たちが始めた精製所。自分の畑の実に加え、近くの農家の実も買って精製する。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "リオ・ブランコ",
+      "l": "Río Blanco",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アレハンドラ・コルデロ・ソラノ",
+      "ol": "Alejandra Cordero Solano",
+      "p": "wh",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ジャバ種",
+        "2026年 水洗式部門1位（91.36点）"
+       ],
+       [
+        "ハニー・ゲイシャ種",
+        "2026年 ハニー・ナチュラル部門3位（90.61点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラス・ヌベス",
+      "l": "Las Nubes",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アレックス・ウレーニャ・マリン",
+      "ol": "Alex Ureña Marín",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ種",
+        "2026年 ハニー・ナチュラル部門1位（91.06点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "サン・イシドロ・ラブラドール",
+      "l": "Hacienda San Isidro Labrador",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホエル・モンヘ・ナランホ、マティアス・モンヘ・レイバ",
+      "ol": "Johel Monge Naranjo / Matias Monge Leiva",
+      "p": "wx",
+      "k": 2,
+      "f": [
+       [
+        "エル・セドロ区画",
+        "水洗式・ゲイシャ種。2026年 水洗式部門3位（90.67点）"
+       ],
+       [
+        "ドン・ダリオ区画",
+        "特殊発酵・ゲイシャ種。2026年 実験部門3位（90.22点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "西部渓谷",
+    "la": "Valle Occidental",
+    "old": "",
+    "items": [
+     {
+      "n": "アギレラ・ブラザーズ",
+      "l": "Aguilera Bros",
+      "t": "精製所",
+      "role": "農園主",
+      "o": "アギレラ家の12人きょうだい",
+      "ol": "Los Hermanos Aguilera",
+      "p": "h",
+      "k": 1,
+      "f": [
+       [
+        "リチョ農園",
+        "1,500m／ビジャサルチ、カトゥーラ"
+       ],
+       [
+        "トーニョ、エドガー、チャヨテ、アンヘリーナ、マティルデ農園",
+        "標高は未確認"
+       ]
+      ],
+      "d": "2007年の品評会4位の賞金で精製所を建てた。標高の高い畑は実のぬめりを多く落とし、低い畑は多く残すハニーにする。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "スマバ・デ・ルルデス",
+      "l": "Sumava de Lourdes",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "フランシスコ・メナ",
+      "ol": "Francisco Mena",
+      "p": "hnx",
+      "k": 1,
+      "f": [
+       [
+        "モンテ・ルルデス農園",
+        "1,700m（ロス・ピノス区画）／ビジャサルチ"
+       ],
+       [
+        "モンテ・ジャノ・ボニート農園",
+        "カトゥーラ。2016年の品評会1位（93.41点）"
+       ]
+      ],
+      "d": "農園全体は標高1,670〜1,790m。実のぬめりを残し、水なしのタンクで5日発酵させる「ブラックムーン」という作り方がある。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "アルバル",
+      "l": "Arbar",
+      "t": "精製所",
+      "role": "農園主",
+      "o": "カルロス・アリエタ、マリア・バルボサ",
+      "ol": "Carlos Arrieta / Maria Barboza",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "エル・マナンティアル農園",
+        "1,600m／約3ヘクタール"
+       ],
+       [
+        "ラ・カサ農園",
+        "ゲイシャ、ケニア"
+       ],
+       [
+        "ラ・イスラ農園",
+        "1,400m／1.4ヘクタール"
+       ],
+       [
+        "ドン・ペドロ農園",
+        "標高は未確認"
+       ]
+      ],
+      "d": "2014年から自分たちで精製を始めた。精製はおもにマリアが受け持つ。",
+      "s": [
+       6
+      ]
+     },
+     {
+      "n": "ボルカン・アスル",
+      "l": "Volcán Azul",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アレホ・カストロ・カーレ",
+      "ol": "Alejo Castro Kahle",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "ハニー・SL28種",
+        "2026年 ハニー・ナチュラル部門4位（89.44点）"
+       ]
+      ],
+      "d": "バルバ火山とポアス火山の斜面、ロス・サントスに畑を持つ。1800年代半ばから続く家族の農園。",
+      "s": [
+       1,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "中央渓谷",
+    "la": "Valle Central",
+    "old": "旧トレス・リオスを含む",
+    "items": [
+     {
+      "n": "ブルマス・デル・スルキ",
+      "l": "Brumas del Zurquí",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "フアン・ラモン・アルバラード",
+      "ol": "Juan Ramón Alvarado",
+      "p": "h",
+      "k": 3,
+      "f": [
+       [
+        "ブルマス・デル・スルキ農園",
+        "1,650m／ビジャサルチ"
+       ]
+      ],
+      "d": "2003〜2004年に精製所と焙煎所を建てた。",
+      "s": [
+       7
+      ]
+     },
+     {
+      "n": "ラス・ラハス",
+      "l": "Las Lajas",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "オスカル・チャコン、フランシスカ・チャコン",
+      "ol": "Oscar & Francisca Chacón",
+      "p": "nh",
+      "k": 1,
+      "f": [
+       [
+        "いくつかの区画、合わせて38ヘクタール",
+        "標高は資料ごとに違うため未確認"
+       ]
+      ],
+      "d": "ナチュラルとハニーで名を知られた3代目。1980年に父を農薬の病気で亡くし、有機栽培へ切り替えた。区画によっては水洗式も作る。",
+      "s": [
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "トゥリアルバ",
+    "la": "Turrialba",
+    "old": "旧オロシを含む",
+    "items": [
+     {
+      "n": "アキアレス",
+      "l": "Aquiares Estate",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "ロベロ家ほか、3家族の共同所有",
+      "ol": "Diego Robelo（農園の責任者）",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "アキアレス農園",
+        "1,000〜1,400m／日陰で育てる畑600ヘクタール"
+       ],
+       [
+        "おもな品種",
+        "カトゥーラ、セントロアメリカーノ"
+       ]
+      ],
+      "d": "1890年にイギリス人の農家が開いた、国内でも指折りの大きな農園。1,800人が暮らす村がある。",
+      "s": [
+       9,
+       10,
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ペレス・セレドン",
+    "la": "Pérez Zeledón",
+    "old": "旧ブルンカの一部",
+    "items": [
+     {
+      "n": "リベンセ・デル・チリポ",
+      "l": "Café Rivense del Chirripó",
+      "t": "精製所",
+      "role": "農園主",
+      "o": "レグロ・ウレーニャ、イサベル・ロハス",
+      "ol": "Régulo Ureña / Isabel Rojas",
+      "p": "hx",
+      "k": 3,
+      "f": [
+       [
+        "ロス・シプレセス農園",
+        "実のぬめりをすべて残すフルハニー。標高は未確認"
+       ]
+      ],
+      "d": "2005年に二人で始め、いまは家族で運営。地域のほかの農家の精製も手伝う。",
+      "s": [
+       11
+      ]
+     },
+     {
+      "n": "エル・コラ・ロハ",
+      "l": "El Cola Roja",
+      "t": "農園",
+      "role": "農園主",
+      "o": "セネル・カンポス・バルベルデ",
+      "ol": "Senel Campos Valverde",
+      "p": "nx",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ゲイシャ種",
+        "2026年 ハニー・ナチュラル部門10位（88.78点）"
+       ],
+       [
+        "特殊発酵・ゲイシャ種",
+        "2026年 実験部門9位（89.11点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "コト・ブルス",
+    "la": "Coto Brus",
+    "old": "旧ブルンカの一部",
+    "items": []
+   },
+   {
+    "ja": "北部",
+    "la": "Zona Norte",
+    "old": "旧グアナカステを含む",
+    "items": []
+   }
+  ]
+ },
+ "gt": {
+  "note": "地域は県で分けています。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Guatemala 2026」（品評会の公式結果）",
+    "https://allianceforcoffeeexcellence.org/guatemala-2026/"
+   ],
+   [
+    "Stumptown「The Aguirres」",
+    "https://stumptowncoffee.com/pages/producer-aguirres"
+   ],
+   [
+    "Proud Mary「Santa Felisa Pacamara Natural」",
+    "https://proudmarycoffee.com/products/guatemala-santa-felisa-pacamara-natural"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ウエウエテナンゴ",
+    "la": "Huehuetenango",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・インヘルト",
+      "l": "El Injerto",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "アルトゥーロ・アギーレ父子",
+      "ol": "Arturo Aguirre Sr. / Arturo Aguirre Jr.",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "エル・インヘルト第1農園",
+        "1,500〜1,900m"
+       ],
+       [
+        "ナチュラル・ゲイシャ種",
+        "2026年 希少品種のナチュラル・ハニー部門1位（91.86点）"
+       ]
+      ],
+      "d": "750ヘクタールの半分より多くを自然林として守る。わき水で実を運び、水力発電の電気も自分たちで作る。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "ラス・マカダミアス",
+      "l": "Las Macadamias",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "ラス・マカダミアス社",
+      "ol": "Las Macadamias, S.A.",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 希少品種の水洗式部門1位（90.77点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ロス・アグアカトネス",
+      "l": "Los Aguacatones",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ロサ・マリア・デ・ラ・ペーニャ・イジェスカス",
+      "ol": "Rosa Maria De La Peña Illescas",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ブルボンなど4品種",
+        "2026年 ワン・オブ・ア・カインド部門1位（89.86点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "リンコン・デル・カフェ",
+      "l": "Rincón Del Café",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・エルナン・ペレス・バリージャス",
+      "ol": "Jose Hernan Perez Barillas",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・パカマラ種",
+        "2026年 希少品種のナチュラル・ハニー部門3位（89.14点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ハラパ",
+    "la": "Jalapa",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・モリート",
+      "l": "El Morito",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・ロベルト・モンテロソ・ピネダ",
+      "ol": "Jose Roberto Monterroso Pineda",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 希少品種の水洗式部門2位（90.75点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "リオ・ドラード",
+      "l": "Rio Dorado",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・ロベルト・モンテロソ・ピネダ",
+      "ol": "Jose Roberto Monterroso Pineda",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ種",
+        "2026年 希少品種のナチュラル・ハニー部門4位（87.66点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "チマルテナンゴ",
+    "la": "Chimaltenango",
+    "old": "",
+    "items": [
+     {
+      "n": "サンタ・フェリサ",
+      "l": "Santa Felisa",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アナベラ・メネセス、アントニオ・メネセス",
+      "ol": "Anabella & Antonio Meneses",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・パカマラ種",
+        "2026年 希少品種のナチュラル・ハニー部門8位（87.30点）"
+       ]
+      ],
+      "d": "1904年からメネセス家が続ける農園。直射日光を避けて干し、畑にいる微生物の働きで発酵を進める。",
+      "s": [
+       1,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "グアテマラ県",
+    "la": "Guatemala",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ソコーロ",
+      "l": "El Socorro",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "セルコル社",
+      "ol": "Cercol, S.A.",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 希少品種の水洗式部門3位（90.57点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ケツァルテナンゴ",
+    "la": "Quetzaltenango",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・ロシータ",
+      "l": "La Rosita",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "アグリコラ・サン・イシドロ社",
+      "ol": "Agricola San Isidro, S.A.",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ブルボン種",
+        "2026年 ワン・オブ・ア・カインド部門3位（88.93点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ソロラ",
+    "la": "Sololá",
+    "old": "",
+    "items": [
+     {
+      "n": "パンポヒラ",
+      "l": "Pampojila y Anexos",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "アグロペクアリア・アティトラン社",
+      "ol": "Agropecuaria Atitlan, Ltda.",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ルイル11種",
+        "2026年 希少品種のナチュラル・ハニー部門7位（87.36点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "hn": {
+  "note": "地域は県で分けています。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Honduras 2026」（品評会の公式結果）",
+    "https://allianceforcoffeeexcellence.org/honduras-2026/"
+   ],
+   [
+    "Stumptown「Marysabel Caballero & Moisés Herrera」",
+    "https://stumptowncoffee.com/producers/marysabel-caballero-moises-herrera"
+   ],
+   [
+    "Ozone Coffee「Benjamín Paz Muñoz」",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-benjamin-paz-munoz"
+   ],
+   [
+    "Proud Mary「Benjamin Paz La Salsa Geisha Washed」",
+    "https://proudmarycoffee.com/products/limited-honduras-benjamin-paz-la-salsa-geisha-washed"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "サンタ・バルバラ",
+    "la": "Santa Bárbara",
+    "old": "",
+    "items": [
+     {
+      "n": "サン・ビセンテ",
+      "l": "Beneficio San Vicente",
+      "t": "精製所（脱殻と輸出）",
+      "role": "農園主",
+      "o": "パス家（創業はフィデル・パス）",
+      "ol": "Fidel Paz / Benjamín Paz Muñoz",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "ラ・サルサ農園",
+        "ゲイシャ、SL28。2026年 希少品種部門2位、ナチュラル（90.46点）"
+       ],
+       [
+        "ラ・オルキデア農園",
+        "約1,650m／パカス"
+       ]
+      ],
+      "d": "2つの農園は息子のベンハミンが持つ。ラ・オルキデアには農園専用の精製の設備がある。",
+      "s": [
+       1,
+       3,
+       4
+      ]
+     },
+     {
+      "n": "ラス・アカシアス、エル・マンゴ",
+      "l": "Las Acacias / El Mango",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エビン・ホエル・モレノ・レイエス",
+      "ol": "Evin Joel Moreno Reyes",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "ラス・アカシアス農園",
+        "水洗式・パカス種。2026年 伝統品種部門3位（89.61点）"
+       ],
+       [
+        "エル・マンゴ農園",
+        "水洗式・SL28種。2026年 希少品種部門5位（88.25点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラ・ロマ",
+      "l": "La Loma",
+      "t": "農園",
+      "role": "農園主",
+      "o": "オトニエル・サガストゥメ・ピネダ",
+      "ol": "Ottoniel Sagastume Pineda",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・パライネマ種",
+        "2026年 パライネマ部門1位（89.14点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "バイデ農園",
+      "l": "Finca Baide",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ラモン・ヘオバニ・バイデ・レイバ",
+      "ol": "Ramon Jeovany Baide Leiva",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ種",
+        "2026年 希少品種部門6位（88.11点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "レンピラ",
+    "la": "Lempira",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・カスカーダ",
+      "l": "La Cascada",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エドラス・ネエミアス・ゲバラ・ムニョス",
+      "ol": "Edras Nehemias Guevara Muñoz",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ティピカ種",
+        "2026年 伝統品種部門1位（89.82点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "エル・マナンティアル",
+      "l": "El Manantial",
+      "t": "農園",
+      "role": "農園主",
+      "o": "パトリシオ・ナバロ・ペレス",
+      "ol": "Patricio Navarro Perez",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ティピカ種",
+        "2026年 伝統品種部門2位（89.71点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラ・カサ",
+      "l": "La Casa",
+      "t": "農園",
+      "role": "農園主",
+      "o": "イルマ・コンスエロ・ボニージャ・エルナンデス",
+      "ol": "Irma Consuelo Bonilla Hernandez",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ティピカ種",
+        "2026年 伝統品種部門5位（87.96点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "インティブカ",
+    "la": "Intibucá",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ピンポーロ",
+      "l": "El Pimporro",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フランシスコ・アルバラード・ゴメス",
+      "ol": "Francisco Alvarado Gomez",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 希少品種部門1位（90.50点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ラ・パス",
+    "la": "La Paz",
+    "old": "マルカラ周辺",
+    "items": [
+     {
+      "n": "カバジェロ夫妻の農園",
+      "l": "Finca El Puente",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "マリサベル・カバジェロ、モイセス・エレーラ",
+      "ol": "Marysabel Caballero / Moisés Herrera",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "エル・プエンテ農園ほか",
+        "1,550〜1,800m"
+       ]
+      ],
+      "d": "マリサベルは4代目で、一家の栽培は1907年から。モイセスが2017年に独自のナチュラルの手順を作った。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "リキダンバル",
+      "l": "Liquidambar",
+      "t": "農園",
+      "role": "農園主",
+      "o": "マ・ネリ・マルケス・グラナドス",
+      "ol": "Ma Nery Marquez Granados",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・パライネマ種",
+        "2026年 パライネマ部門9位（87.57点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "フランシスコ・モラサン",
+    "la": "Francisco Morazán",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ピノ",
+      "l": "El Pino",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フアン・デ・ディオス・メディナ・モントヤ",
+      "ol": "Juan De Dios Medina Montoya",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 希少品種部門3位（90.39点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "エル・パライソ",
+    "la": "El Paraíso",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ラウレル",
+      "l": "El Laurel",
+      "t": "農園",
+      "role": "農園主",
+      "o": "オスカル・ダニエル・ラミレス・バレリオ",
+      "ol": "Oscar Daniel Ramirez Valerio",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・パライネマ種",
+        "2026年 パライネマ部門6位（87.68点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "sv": {
+  "note": "地域は品評会の産地区分です。テカパ火山だけは、農園の紹介に書かれた場所です。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「El Salvador 2026」（品評会の公式結果）",
+    "https://allianceforcoffeeexcellence.org/el-salvador-2026/"
+   ],
+   [
+    "Tim Wendelboe「Los Pirineos」",
+    "https://timwendelboe.no/pages/los-pirineos"
+   ],
+   [
+    "Wikipedia「Aida Batlle」",
+    "https://en.wikipedia.org/wiki/Aida_Batlle"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "アロテペック・メタパン",
+    "la": "Alotepec-Metapán",
+    "old": "",
+    "items": [
+     {
+      "n": "ロス・モラレス",
+      "l": "Los Morales",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エンリ・ミルトン・モラレス・ウマーニャ",
+      "ol": "Henri Milton Morales Umaña",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ゲイシャ種",
+        "2026年 ナチュラル部門1位（91.70点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "レイエス",
+      "l": "Reyes",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フアン・ミゲル・レイエス",
+      "ol": "Juan Miguel Reyes",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・パカマラ種",
+        "2026年 水洗式・ハニー部門2位（90.88点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "サン・アンドレス",
+      "l": "San Andrés",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・アルフレド・レシーノス・ディアス",
+      "ol": "Jose Alfredo Recinos Diaz",
+      "p": "x",
+      "k": 2,
+      "f": [
+       [
+        "嫌気性発酵のナチュラル・ゲイシャ種",
+        "2026年 実験部門1位（90.55点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ドン・ハイメ",
+      "l": "Don Jaime",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ハイメ・リカルド・ゲバラ・チャベス",
+      "ol": "Jaime Ricardo Guevara Chavez",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 水洗式・ハニー部門6位（88.45点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "アパネカ・イラマテペック",
+    "la": "Apaneca-Ilamatepec",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・エスペランサ",
+      "l": "La Esperanza",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "インベルシオネス・サントナーノ社",
+      "ol": "Inversiones Santonano, S.A. de C.V.",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ベルナルディーナ種",
+        "2026年 水洗式・ハニー部門1位（91.95点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "サンタ・ソフィア",
+      "l": "Santa Sofia",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "パクビル社",
+      "ol": "Pacvil, S.A. de C.V.",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ベルナルディーナ種",
+        "2026年 ナチュラル部門3位（90.10点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "エル・セロ",
+      "l": "El Cerro",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フェルナンド・レト・エスコバル・サラベリア",
+      "ol": "Fernando Leto Escobar Salaverria",
+      "p": "x",
+      "k": 2,
+      "f": [
+       [
+        "嫌気性発酵のナチュラル・パカマラ種",
+        "2026年 実験部門3位（89.60点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "フィンカ・エチオピア",
+      "l": "Finca Ethiopia",
+      "t": "農園",
+      "role": "農園主",
+      "o": "サンドラ・シオマラ・ベラスケス・モレノ",
+      "ol": "Sandra Xiomara Velasquez Moreno",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ種",
+        "2026年 水洗式・ハニー部門4位（88.65点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "テカパ火山",
+    "la": "Tecapa",
+    "old": "ウスルタン県チナメカ",
+    "items": [
+     {
+      "n": "ロス・ピリネオス",
+      "l": "Los Pirineos",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "ディエゴ・バラオナ",
+      "ol": "Diego Baraona",
+      "p": "hnx",
+      "k": 1,
+      "f": [
+       [
+        "ロス・ピリネオス農園",
+        "1,100〜1,400m／150ヘクタール以上"
+       ],
+       [
+        "名高い品種",
+        "パカマラ（植えた品種は80種より多い）"
+       ]
+      ],
+      "d": "5代目のディエゴが2020年に父ヒルベルトから継いだ。炭酸ガスを使う発酵、ナチュラル、ハニーなどを手がける。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "地域は未確認",
+    "la": "",
+    "old": "",
+    "items": [
+     {
+      "n": "キリマンジャロ",
+      "l": "Finca Kilimanjaro",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アイダ・バトレ",
+      "ol": "Aida Batlle",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "キリマンジャロ農園",
+        "標高は未確認"
+       ]
+      ],
+      "d": "農業を始めた翌年の2003年に、国内で初めて開かれた品評会で1位になった。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "br": {
+  "note": "地域は品評会の産地区分です。ブラジルの結果の表には精製の欄がなく、部門の名前から読み取りました。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Brazil 2026」（品評会の公式結果）",
+    "https://allianceforcoffeeexcellence.org/brazil-2026/"
+   ],
+   [
+    "Ozone Coffee「Ipanema Estates」",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-ipanema-estates"
+   ],
+   [
+    "REC COFFEE「Daterra Farm」",
+    "https://rec-coffee.com/en/pages/daterra-coffee"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "マンチケイラ・デ・ミナス",
+    "la": "Mantiqueira de Minas",
+    "old": "",
+    "items": [
+     {
+      "n": "イパネマ",
+      "l": "Ipanema Agrícola",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "イパネマ・アグリコラ社",
+      "ol": "Ipanema Agrícola S/A",
+      "p": "x",
+      "k": 2,
+      "f": [
+       [
+        "特殊発酵・ゲイシャ種",
+        "2026年 実験部門1位（92.25点）"
+       ],
+       [
+        "リオ・ベルデ農園",
+        "900〜1,330m／626ヘクタール。69の区画に分けて管理"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "ノッサ・セニョーラ・ダス・カンデイアス",
+      "l": "Sítio Nossa Senhora das Candeias",
+      "t": "農園",
+      "role": "農園主",
+      "o": "イルダ・カンジダ・ダ・シルバ",
+      "ol": "Hilda Candida da Silva",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ゲイシャ種",
+        "2026年 ナチュラル部門1位（91.29点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "バルゼン・アレグレ",
+      "l": "Sítio Vargem Alegre",
+      "t": "農園",
+      "role": "農園主",
+      "o": "クレベルソン・ダニエル・ダ・シルバ",
+      "ol": "Cleverson Daniel da Silva",
+      "p": "",
+      "pt": "水洗式かハニー（結果の表に区別なし）",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ種",
+        "2026年 水洗式・ハニー部門1位（91.31点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ベラ・ビスタ",
+      "l": "Sítio Bela Vista",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ジャルバス・クレト・ロペス",
+      "ol": "Jarbas Cleto Lopes",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・アララ種",
+        "2026年 ナチュラル部門3位（90.48点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "セラード・ミネイロ",
+    "la": "Cerrado Mineiro",
+    "old": "",
+    "items": [
+     {
+      "n": "ダテーラ",
+      "l": "Daterra",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ルイス・パスコアル",
+      "ol": "Luis Pascoal",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "ダテーラ農園",
+        "6,618ヘクタール。216の区画ごとに土と雨を記録"
+       ],
+       [
+        "標高",
+        "未確認"
+       ]
+      ],
+      "d": "1980年代に始まった農園。くだものと牛からコーヒーへ移った。新しい品種や精製の研究で知られる。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "オーリョス・ダグア",
+      "l": "Fazenda Olhos d’Água",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フラビオ・マルシオ・フェレイラ・ダ・シルバ",
+      "ol": "Flavio Marcio Ferreira da Silva",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・アララ種",
+        "2026年 ナチュラル部門2位（90.88点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラゴア・ドス・エストゥラーノス",
+      "l": "Fazenda Lagoa dos Estulanos",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ビトール・マルセロ・ケイロス・バルボーザ",
+      "ol": "Vitor Marcelo Queiroz Barbosa",
+      "p": "",
+      "pt": "水洗式かハニー（結果の表に区別なし）",
+      "k": 2,
+      "f": [
+       [
+        "黄カトゥアイ種",
+        "2026年 水洗式・ハニー部門3位（89.92点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "カナストラ",
+    "la": "Café da Canastra",
+    "old": "",
+    "items": [
+     {
+      "n": "サン・ペドロ",
+      "l": "Sítio São Pedro",
+      "t": "農園",
+      "role": "農園主",
+      "o": "レチシア・ブラス",
+      "ol": "Leticia Bras",
+      "p": "x",
+      "k": 2,
+      "f": [
+       [
+        "特殊発酵・ゲイシャ種",
+        "2026年 実験部門2位（90.13点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "カンポ・アレグレ",
+      "l": "Fazenda Campo Alegre",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ジャイール・ブラス",
+      "ol": "Jair Bras",
+      "p": "x",
+      "k": 2,
+      "f": [
+       [
+        "特殊発酵・パライーゾ種",
+        "2026年 実験部門3位（90.10点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "bo": {
+  "note": "出典はすべてOzone Coffeeの紹介で、生産者はロドリゲス家のアグリカフェと関わりのある所に偏っている。",
+  "src": [
+   [
+    "Ozone Coffee「Daniela and Pedro Rodríguez」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-daniela-and-pedro-rodriguez"
+   ],
+   [
+    "Ozone Coffee「La Linda」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-la-linda"
+   ],
+   [
+    "Ozone Coffee「Carlos Mariaca」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-carlos-mariaca"
+   ],
+   [
+    "Ozone Coffee「Gregorio Palli Mamani」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-gregorio-palli-mamani"
+   ],
+   [
+    "Ozone Coffee「Martin Chirino」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-martin-chirino"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "カラナビ（ラパス県）",
+    "la": "Caranavi",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・リンダ農園",
+      "l": "Finca La Linda",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "アグリカフェ",
+      "ol": "Agricafe",
+      "p": "",
+      "k": 3,
+      "f": [
+       [
+        "ジャバ",
+        "カトゥアイ、ティピカ、SL28、ブルボンも栽培"
+       ]
+      ],
+      "d": "ロドリゲス家の最初の農園で、全品種の母樹がある。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "ドン・カルロス農園",
+      "l": "Finca Don Carlos",
+      "t": "農園",
+      "role": "代表",
+      "o": "カルロス・マリアカ",
+      "ol": "Carlos Mariaca",
+      "p": "",
+      "k": 3,
+      "f": [
+       [
+        "ドン・カルロス",
+        "18.7ha／カトゥーラ、カトゥアイ、ゲイシャ"
+       ]
+      ],
+      "d": "2013年に植えた農園で、マリアカさんは共同経営者。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "ボルカン・デル・ティグレ農園",
+      "l": "Volcán del Tigre",
+      "t": "農園",
+      "role": "農園主",
+      "o": "グレゴリオ",
+      "ol": "Gregorio",
+      "p": "",
+      "k": 3,
+      "f": [
+       [
+        "ボルカン・デル・ティグレ（コパカバーナ地区）",
+        "12haのうちコーヒーは2ha"
+       ]
+      ],
+      "d": "アグリカフェの生産者支援「Sol de la Mañana」に参加。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "マルティン・チリノの農園",
+      "l": "Don Martin",
+      "t": "農園",
+      "role": "農園主",
+      "o": "マルティン・チリノ",
+      "ol": "Martin Chirino",
+      "p": "wx",
+      "k": 3,
+      "f": [
+       [
+        "コパカバーナ地区の区画",
+        "標高1,550〜1,580m／3ha"
+       ]
+      ],
+      "d": "実はアグリカフェのブエナ・ビスタ精製所で、嫌気性発酵を加えた水洗式にする。",
+      "s": [
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "サマイパタ（サンタクルス県）",
+    "la": "Samaipata",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・フエルテ農園",
+      "l": "Finca El Fuerte",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "フィンカス・ロス・ロドリゲス",
+      "ol": "Fincas Los Rodríguez",
+      "p": "",
+      "k": 3,
+      "f": [],
+      "d": "サマイパタで同家が最初に植えた農園。アンボロ国立公園の森に囲まれる。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "フロリポンディオ農園",
+      "l": "Floripondio",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "フィンカス・ロス・ロドリゲス",
+      "ol": "Fincas Los Rodríguez",
+      "p": "",
+      "k": 3,
+      "f": [
+       [
+        "フロリポンディオ",
+        "標高1,710m"
+       ]
+      ],
+      "d": "50を超える品種を植えた品種の苗床がある。",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "co": {
+  "note": "地域は県ごと。生産者紹介は掲載時点の内容で、公開年が古いものもある。",
+  "src": [
+   [
+    "Café Granja La Esperanza「Farms」（農園公式）",
+    "https://cafegranjalaesperanza.com/pages/farms"
+   ],
+   [
+    "Café Granja La Esperanza「History」（農園公式）",
+    "https://cafegranjalaesperanza.com/pages/history"
+   ],
+   [
+    "JA Coffee「Finca El Paraiso」（ロースターの生産者紹介）",
+    "https://jacoffee.com/pages/finca-el-paraiso"
+   ],
+   [
+    "Ozone Coffee「Quebraditas」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/blogs/coffee-archive/colombia-quebraditas-papayo-advanced-honey-ozone-archive-25-26-harvest"
+   ],
+   [
+    "Ozone Coffee「Rodrigo Perafan」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/blogs/passenger/rodrigo-perafan"
+   ],
+   [
+    "Ozone Coffee「Pedro Claros」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-pedro-claros"
+   ],
+   [
+    "Sucafina「Luis Anibal Pink Bourbon Natural」（生豆商社の生産者紹介）",
+    "https://sucafina.com/emea/offerings/luis-anibal-pink-bourbon-natural"
+   ],
+   [
+    "PT's Coffee「La Palma y El Tucán at Five Years」（ロースターの訪問記）",
+    "https://ptscoffee.com/blogs/news/la-palma-y-el-tucan-at-five-years"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "バジェ・デル・カウカ",
+    "la": "Valle del Cauca",
+    "old": "",
+    "items": [
+     {
+      "n": "グランハ・ラ・エスペランサ",
+      "l": "Café Granja La Esperanza",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "カフェ・グランハ・ラ・エスペランサ",
+      "ol": "Café Granja La Esperanza",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "セロ・アスール農園（トルヒーヨ）",
+        "標高1,700〜2,000m"
+       ],
+       [
+        "ラス・マルガリータス農園（カイセドニア）",
+        "標高1,570〜1,850m"
+       ],
+       [
+        "ポトシ農園（カイセドニア）",
+        "標高1,400〜1,860m"
+       ]
+      ],
+      "d": "1945年に始まった。スペシャルティの品種の生産と販売を専門とする。",
+      "s": [
+       1,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "カウカ",
+    "la": "Cauca",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・パライソ農園",
+      "l": "Finca El Paraiso",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ディエゴ・ベルムデス、アレックス・ベルムデス",
+      "ol": "Diego and Alex Bermudez",
+      "p": "wnx",
+      "k": 3,
+      "f": [],
+      "d": "嫌気・好気の発酵や、湯と冷水を使う熱処理で知られる。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ウイラ",
+    "la": "Huila",
+    "old": "",
+    "items": [
+     {
+      "n": "ケブラディータス",
+      "l": "Quebraditas Coffee Farm",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エディンソン・アルゴテ",
+      "ol": "Edinson Argote",
+      "p": "wnh",
+      "k": 3,
+      "f": [
+       [
+        "ケブラディータス／チョロ・アルト（オポラパ）",
+        "標高1,600〜1,850m／ゲイシャ、シドラ、パパジョなど"
+       ]
+      ],
+      "d": "希少品種と、管理した発酵を使う精製が特徴。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "ラス・ピエドラス農園",
+      "l": "Finca Las Piedras",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ロドリゴ・ペラファン",
+      "ol": "Rodrigo Perafan",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ラス・ピエドラス（ラ・アルヘンティーナ）",
+        "標高1,750m"
+       ]
+      ],
+      "d": "水の中で50時間発酵させ、屋根付きの高床で30日かけて乾燥する。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "ラ・チョレラ農園",
+      "l": "Finca La Chorrera",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ペドロ・クラロス",
+      "ol": "Pedro Claros",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "ラ・チョレラ（ピタリト近郊）",
+        "標高1,735m／カトゥーラ、コロンビア、カスティージョ、ピンクブルボン、ゲイシャ"
+       ]
+      ],
+      "d": "8haのうち6haがコーヒー。家族で営む。",
+      "s": [
+       6
+      ]
+     },
+     {
+      "n": "ビジャ・ベトゥリア農園",
+      "l": "Finca Villa Betulia",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ルイス・アニバル・カルデロン",
+      "ol": "Luis Anibal Calderón",
+      "p": "n",
+      "k": 3,
+      "f": [
+       [
+        "ピンクブルボン ナチュラル",
+        "標高1,550m"
+       ]
+      ],
+      "d": "2012年にスペシャルティ向けの品種を植え始めた。",
+      "s": [
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "クンディナマルカ",
+    "la": "Cundinamarca",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・パルマ・イ・エル・トゥカン",
+      "l": "La Palma y El Tucán",
+      "t": "農園と精製所",
+      "role": "代表",
+      "o": "フェリペ・サルディ、エリセ・サルディ",
+      "ol": "Felipe and Elise Sardi",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "周辺の小規模農家から実を買って精製する「Neighbors and Crops」を運営。",
+      "s": [
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "ec": {
+  "note": "地域は県ごと。生産者紹介は掲載時点の内容で、公開年が古いものもある。",
+  "src": [
+   [
+    "Proud Mary「Finca Soledad Typica Mejorado Washed」（ロースターの生産者紹介）",
+    "https://proudmarycoffee.com/products/limited-ecuador-finca-soledad-typica-washed"
+   ],
+   [
+    "PT's Coffee「Juan Peña, Hacienda La Papaya」（ロースターの生産者紹介）",
+    "https://ptscoffee.com/blogs/meet-our-farmers/ecuador-juan-pena-hacienda-la-papaya"
+   ],
+   [
+    "Five Senses「Finca Maputo, Ecuador」（ロースターの生産者紹介）",
+    "https://fivesenses.com.au/products/finca-maputo-ecuador"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "インバブラ",
+    "la": "Imbabura / Intag",
+    "old": "",
+    "items": [
+     {
+      "n": "ソレダ農園",
+      "l": "Finca Soledad",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・“ペペ”・ヒホン",
+      "ol": "José “Pepe” Jijón",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ティピカ・メホラード 水洗式",
+        "ゲイシャ、シドラも栽培"
+       ]
+      ],
+      "d": "2010年に購入した農園で、バイオダイナミック農法を使う。",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ロハ",
+    "la": "Loja",
+    "old": "",
+    "items": [
+     {
+      "n": "アシエンダ・ラ・パパヤ",
+      "l": "Hacienda La Papaya",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フアン・ペーニャ",
+      "ol": "Juan Peña",
+      "p": "wnx",
+      "k": 3,
+      "f": [
+       [
+        "ラ・パパヤ（サラグロ近郊）",
+        "標高1,800〜2,100m／ティピカ・メホラード、シドラ、ゲイシャなど"
+       ]
+      ],
+      "d": "2009年にコーヒー栽培を開始。全区画に灌漑がある。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ピチンチャ",
+    "la": "Pichincha",
+    "old": "",
+    "items": [
+     {
+      "n": "マプト農園",
+      "l": "Finca Maputo",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ヘンリー・ガイボル、ベレナ・ガイボル",
+      "ol": "Henry and Verena Gaibor",
+      "p": "",
+      "k": 3,
+      "f": [
+       [
+        "ティピカ",
+        "平均標高1,350m"
+       ]
+      ],
+      "d": "赤道に近く湿度が高く、午後は霧がかかる。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pa": {
+  "note": "地域はチリキ県内の産地で分けた。順位と点数は2026年のBest of Panamaの公式発表による。",
+  "src": [
+   [
+    "SCAP「Lamastus, Lérida y Altieri lideran el Best of Panama」（2026年の公式発表）",
+    "https://scap-panama.com/lamastus-lerida-y-altieri-lideran-el-best-of-panama-hacienda-la-esmeralda-conquista-la-copa-panama/"
+   ],
+   [
+    "Hacienda La Esmeralda「Our Story」（農園公式）",
+    "https://haciendaesmeralda.com/our-story/"
+   ],
+   [
+    "Lamastus Family Estates「Elida Estate」（農園公式）",
+    "https://lamastusfamilyestates.com/pages/elida-estate"
+   ],
+   [
+    "Finca Lérida「Coffee History」（農園公式）",
+    "https://hotelfincalerida.com/finca-lerida-coffee-history/"
+   ],
+   [
+    "Archers Coffee「Finca El Pergamino」（ロースターの生産者紹介）",
+    "https://archerscoffee.com/collections/panama-el-pergamino-2026"
+   ],
+   [
+    "Proud Mary「Altieri Estate - Alessa」（ロースターの生産者紹介）",
+    "https://proudmarycoffee.com.au/products/panama-altieri-estate-alessa-geisha-natural"
+   ],
+   [
+    "Finca Lérida 公式サイト（所在地）",
+    "https://fincalerida.com/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ボケテ",
+    "la": "Boquete",
+    "old": "",
+    "items": [
+     {
+      "n": "レリダ農園",
+      "l": "Finca Lérida",
+      "t": "農園",
+      "role": "農園主",
+      "o": "マリア・アントネラ・アモルソ",
+      "ol": "María Antonela Amoruso",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ ナチュラル",
+        "2026年 ゲイシャ ナチュラル部門1位（95.63点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1,
+       4,
+       7
+      ]
+     },
+     {
+      "n": "アシエンダ・ラ・エスメラルダ",
+      "l": "Hacienda La Esmeralda",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ピーターソン家",
+      "ol": "Peterson",
+      "p": "wn",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ ナチュラル",
+        "2026年 ゲイシャ ナチュラル部門2位（95.50点）"
+       ],
+       [
+        "ゲイシャ 水洗式",
+        "2026年 ゲイシャ水洗式部門3位（95.25点）"
+       ]
+      ],
+      "d": "2026年のBest of Panamaで、合計点がいちばん多い農園としてコパ・パナマを受けた。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "エリダ・エステート",
+      "l": "Elida Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ラマストゥス家",
+      "ol": "Lamastus",
+      "p": "wnh",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ ナチュラル",
+        "2026年 ゲイシャ ナチュラル部門3位（95.25点）"
+       ]
+      ],
+      "d": "1918年からラマストゥス家が所有。2026年は同家がゲイシャ水洗式部門1位（96.25点）。",
+      "s": [
+       1,
+       3
+      ]
+     },
+     {
+      "n": "アルティエリ",
+      "l": "Altieri Specialty Coffee",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アルティエリ家",
+      "ol": "Altieri",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ミマ農園・ピピム農園",
+        "アルト・キエルとアルト・リノ／ゲイシャ、カトゥーラ、カトゥアイ、ティピカ"
+       ]
+      ],
+      "d": "2026年のBest of Panama 品種部門（ゲイシャ以外）1位（93.63点）。",
+      "s": [
+       1,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "バンビート（ティエラス・アルタス）",
+    "la": "Bambito, Tierras Altas",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ペルガミーノ農園",
+      "l": "Finca Pergamino",
+      "t": "農園",
+      "role": "代表",
+      "o": "ヤネス・デ・ルシッチ",
+      "ol": "Yaneth de Lucich",
+      "p": "wn",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ 水洗式",
+        "2026年 ゲイシャ水洗式部門2位（96.00点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1,
+       5
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pe": {
+  "note": "順位は2026年のCup of Excellenceの一覧（水洗式・ハニー・ナチュラルが並ぶ1つの順位表）によるもので、地域は同表の表記。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Perú 2026」（2026年ペルーCup of Excellence公式結果）",
+    "https://allianceforcoffeeexcellence.org/peru-2026/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "カハマルカ",
+    "la": "Cajamarca",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・エスペランサ農園",
+      "l": "Finca La Esperanza",
+      "t": "農園",
+      "role": "農園主",
+      "o": "フィデル・ワンカス・ワンカス",
+      "ol": "Fidel Huancas Huancas",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 1位（91.71点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラ・ポンデローサ農園",
+      "l": "Finca La Ponderosa",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ドレイデ・ペレス・デルガド",
+      "ol": "Dreyde Perez Delgado",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 3位（90.93点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ワヌコ",
+    "la": "Huanuco",
+    "old": "",
+    "items": [
+     {
+      "n": "パルマ・パンパ",
+      "l": "Palma Pampa",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アルシデス・ニッキ・ロドリゲス・メルガレホ",
+      "ol": "Alcides Nicki Rodriguez Melgarejo",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 2位（91.45点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "クスコ",
+    "la": "Cusco",
+    "old": "",
+    "items": [
+     {
+      "n": "カミノス・デル・インカ",
+      "l": "Caminos del Inka Coffee Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "サミュエル・スミス・ペレス・アラゴン",
+      "ol": "Samuel Smith Perez Aragon",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャ種",
+        "2026年 4位（90.23点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "カンポ・ベルデ",
+      "l": "Campo Verde",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ウィルフレド・アリアス・カンディア",
+      "ol": "Wilfredo Arias Candia",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・SL-09種",
+        "2026年 5位（90.22点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラ・フロレンティーナ",
+      "l": "La Florentina",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アルベルト・カサ・バルボア",
+      "ol": "Alberto Casa Balboa",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・SL-09種",
+        "2026年 6位（89.85点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "チェケレクパンパ",
+      "l": "Cheqreccpampa",
+      "t": "農園",
+      "role": "農園主",
+      "o": "リカルド・チャベス・カンディア",
+      "ol": "Ricardo Chavez Candia",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・SL-09種",
+        "2026年 12位（88.85点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "アマソナス",
+    "la": "Amazonas",
+    "old": "",
+    "items": [
+     {
+      "n": "ロス・サントス農園",
+      "l": "Finca Los Santos SAC",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・サントス・レケホ・ビジャヌエバ",
+      "ol": "Jose Santos Requejo Villanueva",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ種",
+        "2026年 14位（88.66点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "jm": {
+  "note": "ブルーマウンテン地域の生産者だけを載せています。",
+  "src": [
+   [
+    "Jamaica Observer「100 years of Mavis Bank Coffee Factory」（2023年の報道）",
+    "https://jamaicaobserver.com/business/100-years-of-mavis-bank-coffee-factory"
+   ],
+   [
+    "Jamaica Observer「How Dis Mek? – Jamaica Blue Mountain Coffee」（2026年の報道）",
+    "https://www.jamaicaobserver.com/2026/09/07/dis-mek-jamaica-blue-mountain-coffee/"
+   ],
+   [
+    "JA Coffee Traders「Clifton Mount Estate」（生産者紹介）",
+    "https://www.jacoffee.com/pages/cafe-blue"
+   ],
+   [
+    "Coffee Review「Old Tavern Estate Jamaica Blue Mountain」（2007年のレビュー）",
+    "https://coffeereview.com/?p=9461"
+   ],
+   [
+    "UCC上島珈琲「UCCブルーマウンテンコーヒー・クレイトンエステート」（公式）",
+    "https://www.ucc.co.jp/company/coffeebusiness/jamaica.html"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ブルーマウンテン",
+    "la": "Blue Mountain",
+    "old": "",
+    "items": [
+     {
+      "n": "メイビス・バンク・コーヒー・ファクトリー",
+      "l": "Mavis Bank Coffee Factory",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "スペシャルティ・コーヒー・インベストメンツ社",
+      "ol": "Specialty Coffee Investments",
+      "p": "w",
+      "k": 3,
+      "f": [],
+      "d": "4,000軒の生産者からコーヒーを買い取り、自社の工場で精製する。ブランドはジャブラムなど。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "クリフトン・マウント・エステート",
+      "l": "Clifton Mount Estate",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "シャープ家",
+      "ol": "Sharp",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "クリフトン・マウント",
+        "ティピカ"
+       ]
+      ],
+      "d": "1977年からシャープ家が所有し、精製まで農園内で行う。",
+      "s": [
+       3,
+       2
+      ]
+     },
+     {
+      "n": "オールド・タバーン・エステート",
+      "l": "Old Tavern Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "トワイマン家",
+      "ol": "Twyman",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "ブルーマウンテンの標高の高い一帯にある、家族で営む中規模の農園。家族経営は2007年の資料による。",
+      "s": [
+       4,
+       2
+      ]
+     },
+     {
+      "n": "クレイトン・エステート",
+      "l": "Craighton Estate",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "UCC上島珈琲",
+      "ol": "UCC上島珈琲",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ブルーマウンテン",
+        "標高800〜900m／水洗式"
+       ]
+      ],
+      "d": "1981年開設のUCCの直営農園。直営農園の総面積は約100ヘクタール。",
+      "s": [
+       5
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "jp": {
+  "note": "沖縄と小笠原の、取材記事や公式サイトで名前を公表している農園だけを載せています。",
+  "src": [
+   [
+    "マイナビ農業「又吉コーヒー園の取り組み」（2024年の取材記事）",
+    "https://agri.mynavi.jp/2024_03_14_258073"
+   ],
+   [
+    "ADA FARM「安田珈琲」（公式）",
+    "https://farmthefuture.jp/"
+   ],
+   [
+    "琉球新報「国頭村安田の売店コーヒー」（2020年の記事）",
+    "https://ryukyushimpo.jp/news/entry-1147814.html"
+   ],
+   [
+    "Dig the tea「ADA FARM」（2024年の取材記事）",
+    "https://digthetea.com/en/2024/03/ada-farm/"
+   ],
+   [
+    "マイナビ農業「野瀬農園」（2018年の取材記事）",
+    "https://agri.mynavi.jp/2018_02_01_18015/2/"
+   ],
+   [
+    "JAL SKYWARD+「小笠原コーヒー」（取材記事）",
+    "https://skywardplus.jal.co.jp/gate/coffeetravel_ogasawaracoffee_hometown"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "沖縄",
+    "la": "Okinawa",
+    "old": "",
+    "items": [
+     {
+      "n": "又吉コーヒー園",
+      "l": "又吉コーヒー園",
+      "t": "農園",
+      "role": "代表",
+      "o": "又吉拓之",
+      "ol": "又吉拓之",
+      "p": "whn",
+      "k": 3,
+      "f": [],
+      "d": "東村の農園で、2014年にコーヒーの木を植え始めた。カフェや宿泊施設も備える。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "アダ・ファーム",
+      "l": "ADA FARM",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "徳田泰二郎、徳田優子",
+      "ol": "ADA FARM",
+      "p": "n",
+      "k": 3,
+      "f": [
+       [
+        "安田珈琲",
+        "国頭村安田／オーガニック"
+       ]
+      ],
+      "d": "やんばるの山で、森を残しながらコーヒーを栽培する。実ごと乾燥させる精製も行う。",
+      "s": [
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "小笠原（父島）",
+    "la": "Chichijima",
+    "old": "",
+    "items": [
+     {
+      "n": "野瀬農園",
+      "l": "Nose's FarmGarden",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "野瀬家",
+      "ol": "野瀬",
+      "p": "h",
+      "k": 3,
+      "f": [
+       [
+        "小笠原コーヒー",
+        "ティピカ／ハニー（2018年の記事）"
+       ]
+      ],
+      "d": "明治初期に始まった小笠原のコーヒー栽培を復活させた農園。無農薬で育て、手で摘む。",
+      "s": [
+       5,
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "mx": {
+  "note": "順位は2026年のCup of Excellenceの、水洗式、ナチュラル・ハニー、実験の3つの部門ごとのものです。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Mexico 2026」（カップ・オブ・エクセレンス公式結果）",
+    "https://allianceforcoffeeexcellence.org/mexico-2026/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ベラクルス",
+    "la": "Veracruz",
+    "old": "",
+    "items": [
+     {
+      "n": "ウエウエテパン",
+      "l": "Huehuetepan",
+      "t": "農園",
+      "role": "農園主",
+      "o": "マリア・デル・ロサリオ・イライス・バルディビア・オルティス",
+      "ol": "María del Rosario Iraís Valdivia Ortiz",
+      "p": "wx",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（水洗式）",
+        "2026年 水洗式部門1位（91.22点）"
+       ],
+       [
+        "ゲイシャ（ナチュラル・特殊発酵）",
+        "2026年 実験部門2位（90.22点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "エル・イソテ",
+      "l": "El Izote",
+      "t": "農園",
+      "role": "農園主",
+      "o": "カティア・デ・ヘスス・ロエサ・メリノ",
+      "ol": "Katia de Jesus Loeza Merino",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（ハニー）",
+        "2026年 ナチュラル・ハニー部門1位（91.03点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ランチョ・ビエホ",
+      "l": "Rancho Viejo",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ベルナルド・シリ・セサ",
+      "ol": "Bernardo Zilli Cessa",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "アナカフェ14（ハニー）",
+        "2026年 ナチュラル・ハニー部門2位（91.00点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "フィンカ・ポシトス",
+      "l": "Finca Pocitos",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ヘスス・カルロス・カデナ・バルディビア",
+      "ol": "Jesús Carlos Cadena Valdivia",
+      "p": "wn",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（水洗式）",
+        "2026年 水洗式部門2位（90.67点）"
+       ],
+       [
+        "ゲイシャ（ナチュラル）",
+        "2026年 ナチュラル・ハニー部門10位（87.67点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "プエブラ",
+    "la": "Puebla",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ミラグロ",
+      "l": "El Milagro",
+      "t": "農園",
+      "role": "農園主",
+      "o": "カルロス・カンポス・ロドリゲス",
+      "ol": "Carlos Campos Rodriguez",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "マルセレサ、コロンビア（水洗式）",
+        "2026年 水洗式部門3位（90.25点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "チアパス",
+    "la": "Chiapas",
+    "old": "",
+    "items": [
+     {
+      "n": "フィンカ・サンタ・クルス",
+      "l": "Finca Santa Cruz",
+      "t": "農園",
+      "role": "農園主",
+      "o": "クルス・ホセ・アルグエジョ・エンリケス",
+      "ol": "Cruz José Argüello Enriquez",
+      "p": "nx",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（ナチュラル・特殊発酵）",
+        "2026年 実験部門1位（91.33点）"
+       ],
+       [
+        "ゲイシャ（ナチュラル）",
+        "2026年 ナチュラル・ハニー部門9位（87.69点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "オアハカ",
+    "la": "Oaxaca",
+    "old": "",
+    "items": [
+     {
+      "n": "エル・ミラドール",
+      "l": "El Mirador",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エラディオ・ガルシア・エスパーニャ",
+      "ol": "Heladio García España",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ティピカ、ブルボン、ゲイシャ（ハニー）",
+        "2026年 ナチュラル・ハニー部門6位（88.28点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "フィンカ・エル・エンシーノ",
+      "l": "Finca El Encino",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エドガル・ダビド・ガルシア・ガルシア、エフライン・ガルシア・ロペス",
+      "ol": "Edgar David Garcia Garcia Y Efrain Garcia Lopez",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（水洗式）",
+        "2026年 実験部門4位（88点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "ni": {
+  "note": "順位は2026年のCup of Excellenceの部門ごとのものです。ディピルトとモソンテは、結果表にある地区の名前です。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Nicaragua 2026」（カップ・オブ・エクセレンス公式結果）",
+    "https://allianceforcoffeeexcellence.org/nicaragua-2026/"
+   ],
+   [
+    "Ozone Coffee「The Mierisch Family」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-the-mierisch-family"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ディピルト",
+    "la": "Dipilto",
+    "old": "",
+    "items": [
+     {
+      "n": "ロス・アルペス",
+      "l": "Los Alpes",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "インベルシオネス・バジャダレス・アセベド社",
+      "ol": "Inversiones Valladarez Acevedo",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（ナチュラル）",
+        "2026年 ナチュラル・ハニー部門1位（92.00点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "エル・カンバラチェ",
+      "l": "El Cambalache",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アブネル・サムエル・サバラ",
+      "ol": "Abner Samuel Zavala",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（水洗式）",
+        "2026年 水洗式部門1位（91.44点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "モソンテ",
+    "la": "Mozonte",
+    "old": "",
+    "items": [
+     {
+      "n": "サン・ホセ・デ・ラ・ロサ",
+      "l": "San Jose De La Rosa",
+      "t": "農園",
+      "role": "農園主",
+      "o": "タリス・チェノア・アクーニャ・ヒメネス",
+      "ol": "Taris Chenoa Acuña Jimenez",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ（ナチュラル）",
+        "2026年 ナチュラル・ハニー部門2位（90.06点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ラ・フリオサ",
+      "l": "La Furiosa",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "コーヒー・リブレ社",
+      "ol": "Coffee Libre",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "エチオピア74158（水洗式）",
+        "2026年 水洗式部門2位（89.38点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "プマ・プンク",
+      "l": "Puma-punku",
+      "t": "農園",
+      "role": "農園主",
+      "o": "マヌエル・ロサレス・ラウダレス",
+      "ol": "Manuel Rosales Raudales",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "カトゥーラ、カトゥアイ、ブルボン（水洗式）",
+        "2026年 水洗式部門3位（89.13点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ヒノテガ",
+    "la": "Jinotega",
+    "old": "",
+    "items": [
+     {
+      "n": "ラ・ラグーナ",
+      "l": "La Laguna",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ホセ・エディルベルト・ウベダ・セレドン",
+      "ol": "José Edilberto Ubeda Zeledón",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "マラゴジペ（水洗式）",
+        "2026年 水洗式部門8位（87.39点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "フィンカ・ラス・デリシアス",
+      "l": "Finca Las Delicias",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ミエリッシュ家",
+      "ol": "Mierisch",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ラス・デリシアス",
+        "標高1,260〜1,450m／ジャバニカなど"
+       ]
+      ],
+      "d": "コーヒー栽培面積は12ヘクタール。精製は全量水洗式で、高床の棚で乾燥させる。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "マタガルパ",
+    "la": "Matagalpa",
+    "old": "",
+    "items": [
+     {
+      "n": "フィンカ・リモンシージョ",
+      "l": "Finca Limoncillo",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ミエリッシュ家",
+      "ol": "Mierisch",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "リモンシージョ",
+        "標高850〜1,110m／ジャバニカ、パカマラなど"
+       ]
+      ],
+      "d": "コーヒー栽培面積119ヘクタールのほか、54ヘクタールの保護された雨林を持つ。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "us": {
+  "note": "ハワイ州の農園だけを載せています。コナの順位は、コナ・コーヒー・カルチュラル・フェスティバルの品評会のものです。",
+  "src": [
+   [
+    "Greenwell Farms「About Greenwell Farms」（公式）",
+    "https://www.greenwellfarms.com/about-us/"
+   ],
+   [
+    "Greenwell Farms「The Story of Greenwell Farms and 100% Kona Coffee」（公式）",
+    "https://www.greenwellfarms.com/blogs/news/the-story-of-greenwell-farms-and-100-kona-coffee"
+   ],
+   [
+    "Maui Now「Kona Coffee Cultural Festival announces winners from the 2026 competition」（報道）",
+    "https://mauinow.com/2026/11/18/kona-coffee-cultural-festival-announces-winners-from-the-2026-competition/"
+   ],
+   [
+    "Ka‘ū Coffee Festival「Miranda Farms」（地域の祭り公式の農園紹介）",
+    "https://kaucoffeefestival.com/miranda-farms"
+   ],
+   [
+    "Ka‘ū Coffee Festival「Rusty's Hawaiian」（地域の祭り公式の農園紹介）",
+    "https://kaucoffeefestival.com/rustys-hawaiian"
+   ],
+   [
+    "Kauai Coffee Company「About」（公式）",
+    "https://kauaicoffee.com/about-kauai-coffee-company/"
+   ],
+   [
+    "Kauai Coffee Company「Processing Kauai Coffee」（公式）",
+    "https://kauaicoffee.com/blogs/insights/processing-kauai-coffee"
+   ],
+   [
+    "Maui Now「MauiGrown Coffee marks comeback with 2025/2026 harvest」（報道）",
+    "https://mauinow.com/2026/03/27/mauigrown-coffee-marks-comeback-with-2025-2026-harvest/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ハワイ島コナ",
+    "la": "Kona",
+    "old": "",
+    "items": [
+     {
+      "n": "グリーンウェル・ファームズ",
+      "l": "Greenwell Farms",
+      "t": "農園と精製所",
+      "role": "運営会社",
+      "o": "グリーンウェル・ファームズ社",
+      "ol": "GREENWELL FARMS, INC.",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "コナの豆",
+        "2026年 コナ品評会クリエイティブ部門3位（85.31点）"
+       ]
+      ],
+      "d": "自社の約34ヘクタールに加え、ほかの地主の約24ヘクタールの畑も管理する。",
+      "s": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "n": "コナ・ヒルズ・コーヒー",
+      "l": "Kona Hills Coffee",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "コナ・ヒルズ・コーヒー社",
+      "ol": "Kona Hills Coffee LLC",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "コナ・ティピカ（水洗式）",
+        "2026年 コナ品評会ヘリテージ部門1位（85.63点）"
+       ]
+      ],
+      "d": "ホナウナウの南、コナ地区にある約4ヘクタールの農園。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ハワイ島カウ",
+    "la": "Ka‘ū",
+    "old": "",
+    "items": [
+     {
+      "n": "ミランダズ・ファームズ",
+      "l": "Miranda’s Farms",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ベルタ、ホセ、マリア・ミランダ",
+      "ol": "Berta, Jose and Maria Miranda",
+      "p": "wnx",
+      "k": 3,
+      "f": [
+       [
+        "カウの畑",
+        "標高約490m／ティピカ、ゲイシャなど"
+       ]
+      ],
+      "d": "面積約16ヘクタールに約40,000本のコーヒーの木を育てる。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "ラスティーズ・ハワイアン",
+      "l": "Rusty's Hawaiian",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ロリー・オブラ、ジョアン・オブラ、ラルフ・ガストン",
+      "ol": "Lorie Obra, Joan Obra and Ralph Gaston",
+      "p": "whnx",
+      "k": 3,
+      "f": [
+       [
+        "カウの畑",
+        "標高約520m／ティピカ、マラゴジペなど"
+       ]
+      ],
+      "d": "パハラにある約2.4ヘクタールの農園。嫌気性発酵や酵母を使う精製も行う。",
+      "s": [
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "カウアイ島",
+    "la": "Kauai",
+    "old": "",
+    "items": [
+     {
+      "n": "カウアイ・コーヒー・カンパニー",
+      "l": "Kauai Coffee Company",
+      "t": "農園と精製所",
+      "role": "運営会社",
+      "o": "カウアイ・コーヒー社",
+      "ol": "Kauai Coffee Company",
+      "p": "wn",
+      "k": 3,
+      "f": [],
+      "d": "約1,250ヘクタールでコーヒーを育てる。大半を水洗式で精製する。",
+      "s": [
+       6,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "マウイ島",
+    "la": "Maui",
+    "old": "",
+    "items": [
+     {
+      "n": "マウイグロウン・コーヒー",
+      "l": "MauiGrown Coffee",
+      "t": "農園",
+      "role": "代表",
+      "o": "キモ・ファルコナー",
+      "ol": "Kimo Falconer",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "カアナパリの畑",
+        "レッドカトゥアイ、マウイモカなど"
+       ]
+      ],
+      "d": "西マウイ山地の斜面の畑で栽培し、2025/2026年の収穫を出荷している。",
+      "s": [
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "et": {
+  "note": "地域名は出典の表記。小規模農家が実を持ち込む精製所と組合が中心で、ゲイシャ・ビレッジは単独の農園。",
+  "src": [
+   [
+    "Sucafina「Ayla Sidamo FW Gr. 1」（生豆商社の生産者紹介）",
+    "https://www.sucafina.com/emea/offerings/ayla-sidamo-fw-gr-1"
+   ],
+   [
+    "Sucafina「Wolichu Wacha Guji Natural」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/wolichu-wacha-guji-natural"
+   ],
+   [
+    "Intelligentsia Coffee「Ethiopia」（ロースターの生産者紹介）",
+    "https://www.intelligentsia.com/pages/ethiopia"
+   ],
+   [
+    "H.R. Higgins「Ethiopia Guji Hambela Coffee」（ロースターの紹介）",
+    "https://www.hrhiggins.co.uk/collections/coffee/products/ethiopia-guji-hambela-coffee"
+   ],
+   [
+    "Stumptown「Nano Challa Cooperative」（ロースターの生産者紹介）",
+    "https://www.stumptowncoffee.com/producers/nano-challa-cooperative"
+   ],
+   [
+    "Stumptown「Duromina Cooperative」（ロースターの生産者紹介）",
+    "https://www.stumptowncoffee.com/producers/duromina-cooperative"
+   ],
+   [
+    "Gesha Village Coffee Estate（農園の公式サイト）",
+    "https://www.geshavillage.com/"
+   ],
+   [
+    "Barista Magazine「Gesha Village Brings Ethiopia-Grown Gesha to the World」（専門誌の記事）",
+    "https://www.baristamagazine.com/gesha-village-brings-ethiopia-grown-gesha/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "シダマ",
+    "la": "Sidama / Sidamo",
+    "old": "",
+    "items": [
+     {
+      "n": "アイラ精製所",
+      "l": "Ayla washing station",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "テスティ・スペシャルティ・コーヒー",
+      "ol": "Testi Specialty Coffee",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "精製所の水洗式",
+        "標高1,950〜2,000m／JARC 74110・74158"
+       ]
+      ],
+      "d": "2018年設立。約800軒の農家が実を持ち込む。",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "グジ",
+    "la": "Guji",
+    "old": "",
+    "items": [
+     {
+      "n": "ウォリチュ・ワチャ精製所",
+      "l": "Wolichu Wacha washing station",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ハルソ・ハル・ムデ農協",
+      "ol": "Harso Haru Mude Farmer Cooperative",
+      "p": "n",
+      "k": 3,
+      "f": [
+       [
+        "精製所のナチュラル",
+        "標高1,900〜2,210m"
+       ]
+      ],
+      "d": "2017年に農協が建てた、ウラガの精製所。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "ハンベラ農園",
+      "l": "Hambela",
+      "t": "農園と精製所",
+      "role": "代表",
+      "o": "アマン・アディニュー（METAD）",
+      "ol": "Aman Adinew / METAD",
+      "p": "n",
+      "k": 3,
+      "f": [
+       [
+        "ハンベラの農園",
+        "標高1,900〜2,200m／ナチュラル"
+       ]
+      ],
+      "d": "METADが運営するグジの拠点。農園は約200haと紹介されている。",
+      "s": [
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ジマ",
+    "la": "Jimma",
+    "old": "",
+    "items": [
+     {
+      "n": "ナノ・チャラ農協",
+      "l": "Nano Challa Cooperative",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "カタ・ムドゥガ農協連合",
+      "ol": "Kata Muduga Farmer’s Cooperative Union",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "農協の水洗式",
+        "標高1,900〜2,200m"
+       ]
+      ],
+      "d": "2010年に水洗式の設備を購入し、水洗式を始めた。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "ドゥロミナ農協",
+      "l": "Duromina Cooperative",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "カタ・ムドゥガ農協連合",
+      "ol": "Kata Muduga Union",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "農協の水洗式",
+        "標高1,900〜2,200m"
+       ]
+      ],
+      "d": "2010年に農家が結成。名前はオロモ語で「暮らしを良くする」の意味。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ウェスト・オモ",
+    "la": "West Omo",
+    "old": "ベンチ・マジ",
+    "items": [
+     {
+      "n": "ゲイシャ・ビレッジ農園",
+      "l": "Gesha Village Coffee Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "アダム・オーバートン、レイチェル・サミュエル",
+      "ol": "Adam Overton / Rachel Samuel",
+      "p": "",
+      "k": 3,
+      "f": [
+       [
+        "ゲイシャ1931・ゴリ・ゲシャ・イルバボール",
+        "標高1,950〜2,000m"
+       ]
+      ],
+      "d": "471haの農園。2011年に土地を借りて一から作られた。",
+      "s": [
+       3,
+       7,
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "ke": {
+  "note": "ケニアのファクトリーは、組合が持つ精製所。小規模農家の実を集めて水洗式で仕上げる所を載せた。",
+  "src": [
+   [
+    "Sucafina「Gatomboya AA」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/gatomboya-aa"
+   ],
+   [
+    "Sucafina「Kirigu Nyeri AB」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/kirigu-nyeri-ab"
+   ],
+   [
+    "Sucafina「Kiangundo Nyeri AB」（生豆商社の生産者紹介）",
+    "https://www.sucafina.com/na/offerings/kiangundo-nyeri-ab"
+   ],
+   [
+    "Mercanta「Karogoto AB」（生豆商社の生産者紹介）",
+    "https://coffeehunter.com/coffee/karogoto-ab-2/"
+   ],
+   [
+    "Sucafina「Kamwangi AA」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/kamwangi-aa"
+   ],
+   [
+    "Sucafina「Gakuyuini PB」（生豆商社の生産者紹介）",
+    "https://sucafina.com/apac/offerings/gakuyuini-pb"
+   ],
+   [
+    "Sucafina「Kaguyu AA」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/kaguyu-aa"
+   ],
+   [
+    "Mercanta「Kagumo AA」（生豆商社の生産者紹介）",
+    "https://coffeehunter.com/coffee/kagumo-aa-2/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ニエリ",
+    "la": "Nyeri",
+    "old": "",
+    "items": [
+     {
+      "n": "ガトンボヤ・ファクトリー",
+      "l": "Gatomboya Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "バリチュ農協",
+      "ol": "Barichu Farmers Cooperative Society",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "標高1,400〜2,000m／SL28・SL34・ルイル11・バティアン"
+       ]
+      ],
+      "d": "600人を超える組合員が実を持ち込む。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "キリグ・ファクトリー",
+      "l": "Kirigu Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ガクユ農協",
+      "ol": "Gakuyu Farmers' Cooperative Society",
+      "p": "w",
+      "k": 3,
+      "f": [],
+      "d": "カラティナにあり、385人以上の生産者が実を持ち込む。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "キアングンド・ファクトリー",
+      "l": "Kiangundo Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "キアマ農協",
+      "ol": "Kiama Cooperative Farmers' Society",
+      "p": "w",
+      "k": 3,
+      "f": [],
+      "d": "キアマ農協が運営する4つの精製所のひとつ。690人以上が実を持ち込む。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "カロゴト・ファクトリー",
+      "l": "Karogoto Factory / Karagoto Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "テカング農協",
+      "ol": "Tekangu Farmers' Cooperative Society",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "標高1,700〜1,800m／SL28・SL34・ルイル11・バティアン"
+       ]
+      ],
+      "d": "ケニア山の南側の斜面にあり、900人を超える小規模農家が実を持ち込む。",
+      "s": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "キリニャガ",
+    "la": "Kirinyaga",
+    "old": "",
+    "items": [
+     {
+      "n": "カムワンギ・ファクトリー",
+      "l": "Kamwangi Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ニュー・ンガリアマ農協",
+      "ol": "New Ngariama Farmer Cooperative Society / New Ngariama FCS",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "標高1,600〜1,700m／SL28・SL34・ルイル11"
+       ]
+      ],
+      "d": "1982年設立。約2,500人の農家が実を持ち込む。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "ガクユイニ精製所",
+      "l": "Gakuyuini washing station",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ティリクワ農協",
+      "ol": "Thirikwa Farmers’ Cooperative Society",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "農家の標高1,500〜1,900m／SL28・SL34"
+       ]
+      ],
+      "d": "1,500人を超える組合員が実を持ち込む。",
+      "s": [
+       6
+      ]
+     },
+     {
+      "n": "カグユ・ファクトリー",
+      "l": "Kaguyu Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "イノイ農協",
+      "ol": "Inoi Farmer Cooperative Society",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "標高1,650〜1,750m／SL28・SL34・バティアン・ルイル11"
+       ]
+      ],
+      "d": "1954年登録の農協が持つ精製所。",
+      "s": [
+       7
+      ]
+     },
+     {
+      "n": "カグモ・ファクトリー",
+      "l": "Kagumo Coffee Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ムティラ農協",
+      "ol": "Mutira Farmers’ Cooperative Society",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "標高1,550m／SL28・SL34・バティアン・ルイル11"
+       ]
+      ],
+      "d": "約1,561人の小規模農家が実を持ち込む。",
+      "s": [
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "tz": {
+  "note": "北部は単独の農園、南部のソングウェはAMCOS（農協）が中心。紹介ページは年の記載がない物を含む。",
+  "src": [
+   [
+    "Sucafina「Acacia Hills FW」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/acacia-hills-fw"
+   ],
+   [
+    "Mercanta「Blackburn Estate Forest AA」（生豆商社の生産者紹介）",
+    "https://coffeehunter.com/coffee/blackburn-estate-forest-aa/"
+   ],
+   [
+    "Sucafina「Ilomba AB FW」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/ilomba-ab-fw"
+   ],
+   [
+    "Sucafina「Ruanda Matunda AB FW」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/ruanda-matunda-ab-fw"
+   ],
+   [
+    "InterAmerican Coffee「Tanzania Igale Peaberry」（生豆商社の生産者紹介）",
+    "https://interamericancoffee.com/tanzania-igale"
+   ],
+   [
+    "Mercanta「Nangondo AB」（生豆商社の生産者紹介）",
+    "https://coffeehunter.com/coffee/nangondo-ab/"
+   ],
+   [
+    "Kanji Lalji Ltd「The Coffee Estate」（農園の公式サイト）",
+    "https://aly-lalji.squarespace.com/coffee"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "アルーシャ（カラツ）",
+    "la": "Arusha / Karatu",
+    "old": "",
+    "items": [
+     {
+      "n": "アカシア・ヒルズ農園",
+      "l": "Acacia Hills Estate",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "レオン＆エイディーン・クリスティアナキス",
+      "ol": "Leon & Aideen Christianakis",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "農園の水洗式",
+        "標高1,800〜1,925m／ブルボン・ケント"
+       ],
+       [
+        "ゲイシャ・パカマラの区画",
+        "約1,900m"
+       ]
+      ],
+      "d": "オルディアニ山のそばの農園。敷地内に精製所とカッピングの施設がある。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ブラックバーン農園",
+      "l": "Blackburn Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "マイケル・ゲルケン",
+      "ol": "Michael Gehrken",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "農園の水洗式",
+        "標高1,760〜1,950m／ケント・ニアサ"
+       ]
+      ],
+      "d": "オルディアニの西にある農園。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ソングウェ（ムボジ）",
+    "la": "Songwe / Mbozi",
+    "old": "",
+    "items": [
+     {
+      "n": "イロンバ・ファクトリー",
+      "l": "Ilomba Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "イロンバ・ベストAMCOS",
+      "ol": "Ilomba Best AMCOS",
+      "p": "w",
+      "k": 3,
+      "f": [],
+      "d": "2007年に組合がイロンバ村に建てた精製所。組合員以外の実も受け入れる。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "ルアンダAMCOS",
+      "l": "Ruanda AMCOS",
+      "t": "組合",
+      "role": "組合",
+      "o": "ルアンダAMCOS",
+      "ol": "Ruanda Best AMCOS / Ruanda AMCOS",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "組合の水洗式",
+        "標高1,700m／ブルボン・ケント・ティピカ"
+       ]
+      ],
+      "d": "2006年に57人で登録。2019年には300人を超えた。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "イガレAMCOS",
+      "l": "Igale AMCOS",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "イガレAMCOS",
+      "ol": "Igale AMCOS",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "組合の水洗式",
+        "標高1,700〜1,800m／乾燥は高床"
+       ]
+      ],
+      "d": "6つの村の443人が実を持ち込む。豆の一部を水洗式で作る。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "ナンゴンド・ファクトリー",
+      "l": "Nangondo Factory",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ナンゴンドAMCOS",
+      "ol": "Nangondo Agricultural Marketing Cooperative Society / Nangondo AMCOS",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "標高1,900m／ケント・コンパクト"
+       ]
+      ],
+      "d": "2017年設立の組合で、5つの村の生産者が参加する。",
+      "s": [
+       6
+      ]
+     },
+     {
+      "n": "KLコーヒー農園",
+      "l": "KL Coffee Estates",
+      "t": "農園と精製所",
+      "role": "運営会社",
+      "o": "カンジ・ラルジ社",
+      "ol": "Kanji Lalji Ltd",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "ムボジ・アラビカ",
+        "標高1,500m"
+       ]
+      ],
+      "d": "ムボジのイガンバにある約366ヘクタールの農園。天日で乾かす。",
+      "s": [
+       7
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "ug": {
+  "note": "東部のエルゴン山と西部のルウェンゾリ山地に分けた。精製所の標高と農家の畑の標高は違うことがある。",
+  "src": [
+   [
+    "Ozone Coffee「Bulambuli Washing Station」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-bulambuli-washing-station"
+   ],
+   [
+    "Mercanta「Mt Elgon Gibuzale」（生豆商社の生産者紹介）",
+    "https://coffeehunter.com/the-coffee/mt-elgon-gibuzale/"
+   ],
+   [
+    "Atlantic Specialty Coffee「Uganda - Yembek Natural」（生豆商社の生産者紹介）",
+    "https://new.express.adobe.com/webpage/JQXZkUT75mCN4"
+   ],
+   [
+    "Sucafina「Mubuku Kasese FW」（生豆商社の生産者紹介）",
+    "https://www.sucafina.com/na/offerings/mubuku-kasese-fw"
+   ],
+   [
+    "Mercanta「Rwenzori Bugoye」（生豆商社の生産者紹介）",
+    "https://coffeehunter.com/coffee/rwenzori-bugoye/"
+   ],
+   [
+    "Sucafina「Bukonzo Owemba FW FTO」（生豆商社の生産者紹介）",
+    "https://sucafina.com/na/offerings/bukonzo-owemba-fto-fully-washed"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "エルゴン山",
+    "la": "Mount Elgon",
+    "old": "",
+    "items": [
+     {
+      "n": "ブランブリ精製所",
+      "l": "Bulambuli Washing Station",
+      "t": "精製所",
+      "role": "代表",
+      "o": "ベン・ムホネ",
+      "ol": "Ben Mukhone",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "ブランブリの豆",
+        "標高1,800〜2,300m"
+       ]
+      ],
+      "d": "2021年に建設。周辺の小規模農家から実を買う。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ギブザレ精製所",
+      "l": "Gibuzale washing station",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "キャガラニ・コーヒー",
+      "ol": "Kyagalanyi Coffee Ltd",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "精製所の標高1,900m／SL14・SL28"
+       ]
+      ],
+      "d": "934軒の小規模農家が実を持ち込む。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "シピ・フォールズ精製所",
+      "l": "Sipi Falls Washing Station",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "カワコム",
+      "ol": "Kawacom",
+      "p": "n",
+      "k": 3,
+      "f": [
+       [
+        "イェンベク地区のナチュラル",
+        "標高1,800〜2,000m／SL34・SL14・ブルボン"
+       ]
+      ],
+      "d": "2012年に完成。カプチョルワの生産者の実を精製する。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ルウェンゾリ",
+    "la": "Rwenzori",
+    "old": "",
+    "items": [
+     {
+      "n": "ムブク精製所",
+      "l": "Mubuku Station",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "UGACOF（スカフィナのウガンダ法人）",
+      "ol": "UGACOF",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "水洗式の豆",
+        "農家の標高1,300〜2,030m／SL14"
+       ]
+      ],
+      "d": "カセセの川沿いにあり、4,300人を超える農家が実を持ち込む。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "ブゴエ精製所",
+      "l": "Rwenzori Bugoye",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "キャガラニ・コーヒー",
+      "ol": "Kyagalanyi Coffee Ltd",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "ルウェンゾリ・ブゴエ",
+        "標高1,700〜2,200m"
+       ]
+      ],
+      "d": "カセセのブゴエにあり、約2,000人の農家が登録する。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "ブコンゾ協同組合連合",
+      "l": "Bukonzo Joint Cooperative Union",
+      "t": "組合",
+      "role": "組合",
+      "o": "ブコンゾ協同組合連合",
+      "ol": "Bukonzo Joint Cooperative Union",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "オウェンバ（水洗式）",
+        "標高1,400〜2,200m／SL28"
+       ]
+      ],
+      "d": "1999年に結束。地域ごとの小さな精製設備で水洗式を作る。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "ye": {
+  "note": "農家から実を集めて仕上げる会社を地域名で載せた。個々の農家の場所は載せていない。",
+  "src": [
+   [
+    "Al Mokha「An Introduction to Yemeni Coffee」（輸入会社の紹介）",
+    "https://almokha.com/pages/learn"
+   ],
+   [
+    "Ozone Coffee「A Yemeni coffee we can trace to one farmer」（ロースターの紹介）",
+    "https://ozonecoffee.co.uk/blogs/journal/new-release-yemen-ali-kabeer-jaadi-natural"
+   ],
+   [
+    "Paradise Roasters「Yemen Sharqi Haraz Anaerobic Natural」（ロースターの生産者紹介）",
+    "https://paradiseroasters.com/products/yemen-sharqi-haraz-anaerobic-natural"
+   ],
+   [
+    "Dark Woods Coffee「Yemen, Mokha & Sabcomeed」（ロースターの紹介）",
+    "https://darkwoodscoffee.co.uk/blogs/news/yemen-mokha-sabcomeed"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ハラーズ",
+    "la": "Haraz",
+    "old": "",
+    "items": [
+     {
+      "n": "ハラーズ・コオペラティブ",
+      "l": "Haraaz Cooperative",
+      "t": "組合",
+      "role": "代表",
+      "o": "シャビール・エッジ（Al Ezzi Industries）",
+      "ol": "Shabbir Ezzi / Al Ezzi Industries",
+      "p": "n",
+      "k": 3,
+      "f": [],
+      "d": "2006年から活動し、800人を超える農家が登録。乾燥は農家で行う。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "アキーク・ハラーズ・ブン",
+      "l": "Aqeeq Haraz Bunn",
+      "t": "精製所",
+      "role": "代表",
+      "o": "タヘル・ジワンジ",
+      "ol": "Taher Jiwanji",
+      "p": "n",
+      "k": 3,
+      "f": [],
+      "d": "東ハラーズの農家から完熟した実を直接買い、自社の集荷所を持つ。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "パール・オブ・ティハマ",
+      "l": "Pearl of Tehama",
+      "t": "精製所",
+      "role": "代表",
+      "o": "ファトゥーム・ムスロット",
+      "ol": "Fatoum Muslot",
+      "p": "x",
+      "k": 3,
+      "f": [
+       [
+        "東ハラーズの嫌気性ナチュラル",
+        "密閉発酵48〜72時間"
+       ]
+      ],
+      "d": "約200軒の提携農家の実を、まとめて精製した豆がある。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "複数の地域",
+    "la": "Haraz / Anis / Bani Matar / Al-Qafr",
+    "old": "",
+    "items": [
+     {
+      "n": "サブコミード",
+      "l": "Sabcomeed",
+      "t": "精製所",
+      "role": "代表",
+      "o": "アブドゥルラフマン・ハイル・サイード",
+      "ol": "Abdulrahman Hayel Saeed",
+      "p": "nx",
+      "k": 3,
+      "f": [],
+      "d": "ハラーズやバニ・マタルなどの豆を扱う輸出会社。ナチュラルと嫌気性ナチュラルがある。",
+      "s": [
+       4
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "bi": {
+  "note": "地域は出典にある州の名前です。ブルンジは2025年に18の州を5つにまとめたので、いまの州の名前とは違います。",
+  "src": [
+   [
+    "Long Miles Coffee「Heza」（精製所の紹介資料）",
+    "https://cdn.shopify.com/s/files/1/0267/9953/8273/files/ABOUT_HEZA.pdf"
+   ],
+   [
+    "Sucafina「Nemba Kayanza Cima Natural」（生豆商社の紹介）",
+    "https://sucafina.com/emea/offerings/nemba-kayanza-cima-natural"
+   ],
+   [
+    "Sucafina「Masha Fully Washed」（生豆商社の紹介）",
+    "https://sucafina.com/emea/offerings/masha-fully-washed"
+   ],
+   [
+    "Andytown Coffee Roasters「Turihamwe」（ロースターの生産者紹介）",
+    "https://andytownsf.com/blogs/news/turihamwe-burundis-first-women-owned-washing-station"
+   ],
+   [
+    "Royal Coffee「Burundi and JNP Coffee」（生豆商社の訪問記）",
+    "https://royalcoffee.com/green-coffee-report-burundi-and-jnp-coffee/"
+   ],
+   [
+    "Ozone Coffee「Hafi Cooperative」（ロースターの生産者紹介）",
+    "https://ozonecoffee.co.uk/pages/coffee-producer-hafi-cooperative"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "カヤンザ州",
+    "la": "Kayanza",
+    "old": "",
+    "items": [
+     {
+      "n": "ヘザ",
+      "l": "Heza",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "ロング・マイルズ・コーヒー",
+      "ol": "Long Miles Coffee",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "ヘザ精製所",
+        "標高1,960m"
+       ]
+      ],
+      "d": "2014年4月から稼働する、同社2番目の精製所。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ネンバ",
+      "l": "Nemba",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "グリーンコ",
+      "ol": "Greenco",
+      "p": "x",
+      "k": 3,
+      "f": [
+       [
+        "酵母を使ったナチュラル",
+        "農園の標高1,700m以上／レッドブルボン"
+       ]
+      ],
+      "d": "1,074人の小規模生産者が実を持ち込む精製所。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "マシャ",
+      "l": "Masha",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "グリーンコ",
+      "ol": "Greenco",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "マシャ精製所",
+        "標高1,672m／レッドブルボン"
+       ]
+      ],
+      "d": "1989年に建てられた精製所。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ンゴジ州",
+    "la": "Ngozi",
+    "old": "",
+    "items": [
+     {
+      "n": "トゥリハムウェ",
+      "l": "Turihamwe",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "トゥリハムウェ・トゥラショボラ",
+      "ol": "Turihamwe Turashobora",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "女性7人のグループが2019年に建てた精製所。JNP Coffeeが支援する。",
+      "s": [
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ムインガ州",
+    "la": "Muyinga",
+    "old": "",
+    "items": [
+     {
+      "n": "ハフィ協同組合",
+      "l": "Hafi Cooperative",
+      "t": "組合",
+      "role": "組合",
+      "o": "ハフィ協同組合",
+      "ol": "Hafi Cooperative",
+      "p": "xn",
+      "k": 3,
+      "f": [
+       [
+        "ハフィ",
+        "標高1,715m／ブルボン"
+       ]
+      ],
+      "d": "約2,000人の小規模生産者の組合。ナチュラルと嫌気性の発酵を手がける。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "cd": {
+  "note": "資料は2017〜2022年ごろのものが多く、人数や設備は今と違うことがあります。",
+  "src": [
+   [
+    "The Lost Draft「SOPACDI Bugarula Micro-Station」（ロースターの生産者紹介・2020年の収穫）",
+    "https://thelostdraft.squarespace.com/bean-stories/bugarula"
+   ],
+   [
+    "Twende「Producer Profile 2022」（生産者紹介資料）",
+    "https://cdn.shopify.com/s/files/1/0287/3461/9696/files/Twende-Producer-Profile-2022.pdf"
+   ],
+   [
+    "Farm Africa「Virunga National Park Coffees」（支援団体の資料・2020年ごろ）",
+    "https://farmafrica.org/wp-content/uploads/2024/06/virunga-national-park-coffees-brochure.pdf"
+   ],
+   [
+    "Rikolto「The revival of arabica coffee in eastern DRC」（支援団体の事業紹介・2017〜2022年）",
+    "https://eastafrica.rikolto.org/en/projects/the-revival-of-arabica-coffee-in-eastern-drc"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "南キヴ州",
+    "la": "South Kivu",
+    "old": "",
+    "items": [
+     {
+      "n": "ソパクディ（ブガルラ）",
+      "l": "SOPACDI Bugarula",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ソパクディ協同組合",
+      "ol": "SOPACDI",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ブガルラ小規模精製所",
+        "標高1,500m／ブルボン"
+       ]
+      ],
+      "d": "2003年に始まった組合。ブガルラはイジュウィ島にある小規模精製所。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "アムカ（トゥウェンデ）",
+      "l": "Amka Mlimajo wa Kahawa",
+      "t": "組合",
+      "role": "組合",
+      "o": "アムカ・ムリマジョ・ワ・カハワ協同組合",
+      "ol": "Amka Mlimajo wa Kahawa",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "コンゴ・トゥウェンデ",
+        "標高1,400〜1,800m／ブルボン"
+       ]
+      ],
+      "d": "2011年にできた、カレヘ地区の組合。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "北キヴ州",
+    "la": "North Kivu",
+    "old": "",
+    "items": [
+     {
+      "n": "カワ・カンズルル",
+      "l": "Kawa Kanzururu",
+      "t": "組合",
+      "role": "組合",
+      "o": "カワ・カンズルル協同組合",
+      "ol": "Kawa Kanzururu",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ルウェンゾリ山麓",
+        "標高1,000〜2,000m／ブルーマウンテンなど"
+       ]
+      ],
+      "d": "2014年設立。ベニ地区の組合で、小さな精製所を使う。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "クーパド",
+      "l": "COOPADE",
+      "t": "組合",
+      "role": "組合",
+      "o": "クーパド協同組合",
+      "ol": "COOPADE",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ルベロ地区",
+        "標高1,300〜2,100m／おもにブルーマウンテン"
+       ]
+      ],
+      "d": "2014年設立の組合。小さな精製所の一部は女性部会が運営する。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "カワ・カブヤ",
+      "l": "Kawa Kabuya",
+      "t": "組合",
+      "role": "組合",
+      "o": "カワ・カブヤ協同組合",
+      "ol": "Kawa Kabuya",
+      "p": "w",
+      "k": 3,
+      "f": [],
+      "d": "ベニ・ルベロの組合。小規模精製所で水洗式の豆を作る。",
+      "s": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "イジュウィ島",
+    "la": "Idjwi",
+    "old": "",
+    "items": [
+     {
+      "n": "CPNCK",
+      "l": "SCPNCK",
+      "t": "組合",
+      "role": "組合",
+      "o": "CPNCK（カワ・ケンジャ）",
+      "ol": "Kawa Kenja",
+      "p": "w",
+      "k": 3,
+      "f": [],
+      "d": "イジュウィ島の組合。小規模精製所で水洗式の豆を作る。",
+      "s": [
+       4
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "id": {
+  "note": "2026年のCup of Excellenceの結果にある農園です。結果表の農園の欄は、人の名前がそのまま入っているものが多く、「生産者」は同じ表のFarmerの欄の人です。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Indonesia 2026」（Cup of Excellence公式結果）",
+    "https://allianceforcoffeeexcellence.org/indonesia-2026/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "アチェ・テンガ県",
+    "la": "Aceh Tengah",
+    "old": "",
+    "items": [
+     {
+      "n": "イワンニトサ・プトラの農園",
+      "l": "Iwannitosa Putra",
+      "t": "農園",
+      "role": "生産者",
+      "o": "イワンニトサ・プトラ",
+      "ol": "Iwannitosa Putra",
+      "p": "",
+      "k": 2,
+      "f": [
+       [
+        "スマトラ式",
+        "2026年 2位（90.1点）"
+       ],
+       [
+        "アテン",
+        "品種"
+       ]
+      ],
+      "d": "ブブスン郡の生産者。",
+      "pt": "スマトラ式",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ブキット・サマ農園",
+      "l": "Bukit Sama Farm",
+      "t": "農園",
+      "role": "農園主",
+      "o": "イリヤニ",
+      "ol": "Iriyani",
+      "p": "wh",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ハニー",
+        "2026年 5位（89.65点）"
+       ],
+       [
+        "アテン、カティモール、ティムティム",
+        "品種"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "バンドン県・西バンドン県",
+    "la": "Bandung / Bandung Barat",
+    "old": "",
+    "items": [
+     {
+      "n": "アティン・ヘルマワン",
+      "l": "Ating Hermawan",
+      "t": "農園",
+      "role": "生産者",
+      "o": "エドワード・ケン・ティルタダルマ",
+      "ol": "Edward Ken Tirtadarma",
+      "p": "wh",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ハニー",
+        "2026年 1位（90.25点）"
+       ],
+       [
+        "ティピカ、ブルボン、アテン、P88",
+        "品種"
+       ]
+      ],
+      "d": "結果表では、実験的な精製（Experimental）と書かれている。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ハディトヤ・パムンカスの農園",
+      "l": "Haditya Pamungkas",
+      "t": "農園",
+      "role": "生産者",
+      "o": "ハディトヤ・パムンカス",
+      "ol": "Haditya Pamungkas",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル",
+        "2026年 3位（89.7点）"
+       ],
+       [
+        "S795、P88",
+        "品種"
+       ]
+      ],
+      "d": "結果表では、実験的な精製（Experimental）と書かれている。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ディキ・ワフユディンの農園",
+      "l": "Diki Wahyudin",
+      "t": "農園",
+      "role": "生産者",
+      "o": "ディキ・ワフユディン",
+      "ol": "Diki Wahyudin",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル",
+        "2026年 4位（89.7点）"
+       ],
+       [
+        "S795、アテン、P88",
+        "品種"
+       ]
+      ],
+      "d": "結果表では、実験的な精製（Experimental）と書かれている。",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ガルット県",
+    "la": "Garut",
+    "old": "",
+    "items": [
+     {
+      "n": "フィンカ・ドン・オバル",
+      "l": "Finca Don Obar",
+      "t": "農園",
+      "role": "農園主",
+      "o": "エカ・テグ・クルニアワン",
+      "ol": "Eka Teguh Kurniawan",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル",
+        "2026年 6位（89.2点）"
+       ],
+       [
+        "イエローブルボン、アテン",
+        "品種"
+       ]
+      ],
+      "d": "結果表では、実験的な精製（Experimental）と書かれている。",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "バンリ県キンタマーニ",
+    "la": "Bangli, Kintamani",
+    "old": "",
+    "items": [
+     {
+      "n": "イ・グスティ・マデ＆イ・クトゥッ・カルタマン",
+      "l": "I Gusti Made & I Ketut Kartaman",
+      "t": "農園",
+      "role": "生産者",
+      "o": "ケヴィン・ジョナサン",
+      "ol": "Kevin Jonathan",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル",
+        "2026年 10位（87.85点）"
+       ],
+       [
+        "ティピカ、USDA、コピョル",
+        "品種"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "クリンチ県",
+    "la": "Kerinci",
+    "old": "",
+    "items": [
+     {
+      "n": "ナニック・スリスティヤニの農園",
+      "l": "Nanik Sulistyani",
+      "t": "農園",
+      "role": "生産者",
+      "o": "ナニック・スリスティヤニ",
+      "ol": "Nanik Sulistyani",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式",
+        "2026年 22位（87.2点）"
+       ],
+       [
+        "S795、シガラルタン、コマスティ、アンドゥンサリ",
+        "品種"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pg": {
+  "note": "大きな農園と、小規模農家の組合を、州で分けて載せています。",
+  "src": [
+   [
+    "Sucafina「Sigri Plantation Washed A」（生豆商社の紹介）",
+    "https://sucafina.com/na/offerings/sigri-plantation-washed-a"
+   ],
+   [
+    "Sucafina「Baroida Estate Washed」（生豆商社の紹介）",
+    "https://sucafina.com/na/offerings/baroida-estate-washed"
+   ],
+   [
+    "Sucafina「PNG profiles」（生豆商社の記事）",
+    "https://www.sucafina.com/na/news/png-profiles"
+   ],
+   [
+    "InterAmerican Coffee「Korofeigu Organic」（生豆商社の紹介）",
+    "https://interamericancoffee.com/papua-new-guinea-korofeigu-organic/"
+   ],
+   [
+    "「PNG Enorga」生産者紹介資料（取扱会社の配布PDF）",
+    "https://cdn.shopify.com/s/files/1/0464/9477/7511/files/Papua-New-Guinea-Enorga-1.pdf"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ジワカ州（ワギ渓谷）",
+    "la": "Jiwaka, Waghi Valley",
+    "old": "",
+    "items": [
+     {
+      "n": "シグリ農園",
+      "l": "Sigri Plantation",
+      "t": "農園と精製所",
+      "role": "運営会社",
+      "o": "WRカーペンター",
+      "ol": "WR Carpenter",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "シグリ",
+        "標高1,525m以上／ティピカ、ブルーマウンテンなど"
+       ]
+      ],
+      "d": "1950年代にコーヒーが植えられた農園で、水洗式の豆を作る。",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "東部高地州",
+    "la": "Eastern Highlands",
+    "old": "",
+    "items": [
+     {
+      "n": "バロイダ農園",
+      "l": "Baroida Estate",
+      "t": "農園と精製所",
+      "role": "農園主",
+      "o": "コルブラン家",
+      "ol": "Colbran family",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "バロイダ",
+        "標高1,700〜1,850m／ティピカ、ブルボンなど"
+       ]
+      ],
+      "d": "カイナントゥ地区の農園。周辺の小規模農家の実も加工する。",
+      "s": [
+       2,
+       3
+      ]
+     },
+     {
+      "n": "コロフェイグ農協",
+      "l": "Korofeigu Farmer’s Cooperative",
+      "t": "組合",
+      "role": "組合",
+      "o": "コロフェイグ農協",
+      "ol": "Korofeigu Farmer’s Cooperative",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "コロフェイグ",
+        "標高1,400〜1,900m／アルーシャ、ブルーマウンテン"
+       ]
+      ],
+      "d": "ベナベナ渓谷の97人の生産者の集まり。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "HOAC（エノルガ）",
+      "l": "Highland Organic Agriculture Cooperative",
+      "t": "組合",
+      "role": "組合",
+      "o": "ハイランド・オーガニック農業協同組合",
+      "ol": "Highland Organic Agriculture Cooperative",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "PNGエノルガ（オカパ地区）",
+        "標高1,300〜1,750m／ティピカ、アルーシャ、ブルボン"
+       ]
+      ],
+      "d": "2003年に登録された、小規模生産者約3,000人の組合。",
+      "s": [
+       5
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "rw": {
+  "note": "精製所の資料は年がばらつくので、持ち主や精製所の数は今と違うことがあります。",
+  "src": [
+   [
+    "Algrano「The magic behind Gasharu's coffee」（生豆取引会社の生産者記事・2020年）",
+    "https://algrano.com/learn/rwanda-the-magic-behind-gasharus-coffee"
+   ],
+   [
+    "TYPICA「Gasharu Coffee」（生豆取引会社の生産者紹介）",
+    "https://typica.coffee/en/producers/gasharu-coffee"
+   ],
+   [
+    "This Side Up「Intango」（生豆商社の生産者紹介）",
+    "https://thissideupcoffee.squarespace.com/intango"
+   ],
+   [
+    "IISD「Mahembe Coffee」（研究機関の事例報告・2024年）",
+    "https://iisd.org/system/files/2024-08/responsible-agricultural-investment-rwanda-mahembe-coffee.pdf"
+   ],
+   [
+    "Thanksgiving Coffee「Dukunde Kawa, Musasa」（ロースターの生産者紹介・2021年）",
+    "https://thanksgivingcoffee.com/blogs/blog/dukunde-kawa"
+   ],
+   [
+    "Coffee Hunter「The Triumphant Rwanda Story」（生豆商社の紹介）",
+    "https://coffeehunter.com/the-triumphant-rwanda-story/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "西部州",
+    "la": "Western Province",
+    "old": "",
+    "items": [
+     {
+      "n": "ガシャル",
+      "l": "Gasharu",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "ガシャル・コーヒー",
+      "ol": "Gasharu Coffee",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "ガシャル精製所",
+        "マクバ地区"
+       ]
+      ],
+      "d": "家族経営の会社の精製所。水洗式のほか、ナチュラルやハニーも作る。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "インタンゴ",
+      "l": "Intango",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "ルーツ",
+      "ol": "Roots Inc",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "インタンゴ精製所",
+        "標高1,500〜1,900m／ブルボン系"
+       ]
+      ],
+      "d": "キヴ湖畔の小さな精製所で、ギルバート・ガタリが持ち主。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "マヘンベ・コーヒー",
+      "l": "Mahembe Coffee",
+      "t": "農園と精製所",
+      "role": "代表",
+      "o": "ジャスティン・ムサビイマナ",
+      "ol": "Justin Musabyimana",
+      "p": "wn",
+      "k": 3,
+      "f": [
+       [
+        "ニャガタレ精製所",
+        "ニャマシェケ郡マヘンベ地区"
+       ]
+      ],
+      "d": "自社農園と精製所2か所を持つ会社。豆の9割が水洗式（2024年の資料）。",
+      "s": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ガケンケ郡",
+    "la": "Gakenke",
+    "old": "",
+    "items": [
+     {
+      "n": "ドゥクンデ・カワ（ムササ）",
+      "l": "Dukunde Kawa / Musasa",
+      "t": "組合の精製所",
+      "role": "組合",
+      "o": "ドゥクンデ・カワ協同組合",
+      "ol": "Dukunde Kawa Cooperative",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ムササ",
+        "標高1,600〜2,000m／ブルボン"
+       ]
+      ],
+      "d": "組合員が摘んだ実を、精製所3か所に持ち込む。",
+      "s": [
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "南部州",
+    "la": "Southern Province",
+    "old": "",
+    "items": [
+     {
+      "n": "レメラ",
+      "l": "Remera",
+      "t": "精製所",
+      "role": "運営会社",
+      "o": "ブフ",
+      "ol": "Buf",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "エピファニーが始めたBufの精製所。2003年に建設のための融資を受けた。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "cn": {
+  "note": "雲南省内の市・州で分けており、順位は2026年のGems of Yunnan（カップ・オブ・エクセレンスとは別の品評会）のもの。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Gems of Yunnan 2026」（品評会の公式結果）",
+    "https://allianceforcoffeeexcellence.org/gems-of-yunnan-2026/"
+   ],
+   [
+    "CGTN「Growing coffee in a Chinese border town」（中国の国際放送）",
+    "https://news.cgtn.com/news/2026-12-26/Growing-coffee-in-a-Chinese-border-town-1TbS2U5t5x6/p.html"
+   ],
+   [
+    "Barista Magazine「The Rise of Xingang Coffee in Yunnan, China」（業界誌）",
+    "https://www.baristamagazine.com/the-rise-of-xingang-coffee-in-yunnan-china/"
+   ],
+   [
+    "Sucafina「PaoZhangShan Yunnan Anaerobic Natural」（生豆商社の生産者紹介）",
+    "https://sucafina.com/apac/offerings/paozhangshan-yunnan-anaerobic-natural"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "臨滄市",
+    "la": "Lincang",
+    "old": "",
+    "items": [
+     {
+      "n": "リンツァン・ゲンシア荘園",
+      "l": "Lincang Gengxia Manor",
+      "t": "農園",
+      "role": "代表",
+      "o": "イェン・リー",
+      "ol": "Yan Li",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ",
+        "標高1,600〜1,900m／2026年 1位（91.78点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ソンフォン・コーヒー栽培農民専業合作社",
+      "l": "Lincang Linxiang District Songfeng Coffee",
+      "t": "組合",
+      "role": "代表",
+      "o": "ホン・ジュー",
+      "ol": "Hong Zhu",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ",
+        "標高1,650m／2026年 3位（90.28点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "西双版納州",
+    "la": "Xishuangbanna",
+    "old": "",
+    "items": [
+     {
+      "n": "モンハイ・ユンラー・コーヒー",
+      "l": "Menghai Yunle Coffee",
+      "t": "農園",
+      "role": "代表",
+      "o": "シャンホー・イェン",
+      "ol": "Xianghe Yan",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ",
+        "標高1,650m／2026年 2位（90.53点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "普洱市",
+    "la": "Pu'er",
+    "old": "",
+    "items": [
+     {
+      "n": "ホンアン・リンクスター・コーヒー農民専業合作社",
+      "l": "Menglian Hong’an Linkstar Coffee",
+      "t": "組合",
+      "role": "代表",
+      "o": "ユエチン・リウ",
+      "ol": "Yueqing Liu",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ゲイシャ",
+        "標高1,780m／2026年 4位（89.81点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "シンガン・ヤネイ・コーヒー荘園",
+      "l": "Xingang Yanei Coffee Estate",
+      "t": "農園",
+      "role": "代表",
+      "o": "ジャオ・メイ",
+      "ol": "Zhao Mei",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "孟連県の農園で、2代目のジャオ・メイが運営する。",
+      "s": [
+       2,
+       3
+      ]
+     },
+     {
+      "n": "パオジャンシャンの精製所",
+      "l": "PaoZhangShan",
+      "t": "精製所",
+      "role": "代表",
+      "o": "ジャン・ジェングオ",
+      "ol": "Jianguo Zhang",
+      "p": "x",
+      "k": 3,
+      "f": [
+       [
+        "嫌気性発酵ナチュラル",
+        "標高1,000〜1,200m／おもにカティモール"
+       ]
+      ],
+      "d": "思茅にある同じ名前の村の農家から実を買い、精製する。",
+      "s": [
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "保山市",
+    "la": "Baoshan",
+    "old": "",
+    "items": [
+     {
+      "n": "ズオユエン・コーヒー",
+      "l": "Baoshan Longyang District Zuoyuan Coffee",
+      "t": "農園",
+      "role": "代表",
+      "o": "ホアジー・ユー",
+      "ol": "Huazhi Yu",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "フイシュン・ゲイシャ",
+        "標高1,300〜1,500m／2026年 9位（89.13点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "in": {
+  "note": "出典はロースター1社の生産者紹介が中心で、地域はカルナータカ州のほかタミル・ナードゥ側の丘陵とアラク渓谷に分けた。",
+  "src": [
+   [
+    "Blue Tokai「Producer Series Lot 2 - Ratnagiri Estate」（インドのロースターの生産者紹介）",
+    "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters/producer-series-lot-2"
+   ],
+   [
+    "Blue Tokai「Thogarihunkal Estate」（農園紹介）",
+    "https://bluetokaicoffee.com/pages/thogarihunkal-estate"
+   ],
+   [
+    "Blue Tokai「Kerehaklu Estate」（農園紹介）",
+    "https://www.bluetokaicoffee.com/pages/kerehaklu-estate"
+   ],
+   [
+    "Blue Tokai「M.S. Estate」（農園紹介）",
+    "https://www.bluetokaicoffee.com/pages/merthi-subbangudigy-estate-m-s-estate"
+   ],
+   [
+    "Blue Tokai「Salawara Estate」（扱い豆のページ）",
+    "https://bluetokaicoffee.com/products/salawara-estate"
+   ],
+   [
+    "Blue Tokai「Our Farms」（取引農園の一覧）",
+    "https://bluetokaicoffee.com/pages/our-farms"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "カルナータカ州",
+    "la": "Karnataka",
+    "old": "",
+    "items": [
+     {
+      "n": "ラトナギリ農園",
+      "l": "Ratnagiri Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "パトレ家",
+      "ol": "Patre family",
+      "p": "wx",
+      "k": 3,
+      "f": [
+       [
+        "酵母を使った嫌気性発酵のロット",
+        "ババブーダンギリ近く"
+       ]
+      ],
+      "d": "1927年からパトレ家が管理する農園。レインフォレスト・アライアンス認証を取得。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "トガリフンカル農園",
+      "l": "Thogarihunkal Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ガウダ兄弟",
+      "ol": "Gowda brothers",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "アラビカの区画",
+        "標高1,350m／チャンドラギリ、S795など"
+       ]
+      ],
+      "d": "ババブーダンギリの丘にあり、アラビカとロブスタを区画で分けて育てる。",
+      "s": [
+       2
+      ]
+     },
+     {
+      "n": "ケレハクル農園",
+      "l": "Kerehaklu Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ティパイア家",
+      "ol": "Thipaiah family",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "農園全体",
+        "標高約1,200m／チャンドラギリ、S795など"
+       ]
+      ],
+      "d": "ティパイア家が4世代にわたり営む約111ヘクタールの農園。",
+      "s": [
+       3
+      ]
+     },
+     {
+      "n": "M.S.農園",
+      "l": "Merthi Subbangudigy Estate",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "バラヌール・プランテーションズ",
+      "ol": "Balanoor Plantations",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "農園全体",
+        "標高1,100〜1,400m／チャンドラギリ、S795、ケントなど"
+       ]
+      ],
+      "d": "バラヌール社の農園の一つで、アラビカとロブスタを日陰栽培する。",
+      "s": [
+       4
+      ]
+     },
+     {
+      "n": "サラワラ農園",
+      "l": "Salawara Estate",
+      "t": "農園",
+      "role": "代表",
+      "o": "シャラン",
+      "ol": "Sharan",
+      "p": "x",
+      "k": 3,
+      "f": [
+       [
+        "嫌気性発酵ナチュラルのロット",
+        "標高1,000〜1,200m"
+       ]
+      ],
+      "d": "ハッサン県ベルールにある約146ヘクタールの農園。シャランは3代目の生産者。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "バールバラ農園",
+      "l": "Baarbara Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "インダヴァラ家",
+      "ol": "Indavara family",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "MGプランテーションズを持つインダヴァラ家の3代目が営む。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "シェヴァロイ丘陵",
+    "la": "Shevaroy Hills",
+    "old": "",
+    "items": [
+     {
+      "n": "コーヴェリー・ピーク農園",
+      "l": "Cauvery Peak",
+      "t": "農園",
+      "role": "運営会社",
+      "o": "MSPプランテーションズ",
+      "ol": "MSP Plantations",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "1920年代からシェヴァロイ丘陵でコーヒーを育てる農園群の一つ。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "アラク渓谷",
+    "la": "Araku Valley",
+    "old": "",
+    "items": [
+     {
+      "n": "ヴィシャラクシ生産者会社",
+      "l": "Vishalakshi FPC",
+      "t": "組合",
+      "role": "組合",
+      "o": "ヴィシャラクシFPC",
+      "ol": "Vishalakshi FPC",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "クスマグダ村に接する生産者の組織で、構成員の60%が女性。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "la": {
+  "note": "確かめられたのは、南部のボーラウェン高原にある所だけです。",
+  "src": [
+   [
+    "KPL（ラオス国営通信）「Bolaven Plateau Coffee Producers Cooperative 2025年の輸出」",
+    "https://kpl.gov.la/detail.aspx?id=102335"
+   ],
+   [
+    "Fairtrade Max Havelaar France「Coopérative CPC Plateau des Bolovens」（生産者紹介PDF・仏語）",
+    "https://www.fairtrade.net/content/dam/fairtrade/max-havelaar-france/documents/profils-producteurs/CAFE_CPCPLATEAUDESBOLOVENS_2025.pdf"
+   ],
+   [
+    "Sinouk Coffee「Our Story」（公式）",
+    "https://sinouk-coffee.com/sinouk-coffee-brand/our-story/"
+   ],
+   [
+    "Sinouk Coffee「Coffee Plantation」（公式）",
+    "https://sinouk-coffee.com/locations/coffee-plantation/"
+   ],
+   [
+    "Vientiane Times「Somxay Coffee Farm represents Laos at World of Coffee Asia 2026」（現地紙）",
+    "https://www.vientianetimes.org.la/freefreenews/freecontent_ppou_Somxay_y26.php"
+   ],
+   [
+    "WIPO「A small Farm in Laos and Its Coffee Shop」（世界知的所有権機関の事例紹介）",
+    "https://www.wipo.int/en/web/ip-advantage/w/stories/sackda"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ボーラウェン高原",
+    "la": "Bolaven Plateau",
+    "old": "",
+    "items": [
+     {
+      "n": "ボーラウェン高原コーヒー生産者協同組合",
+      "l": "Bolaven Plateau Coffee Producers Cooperative",
+      "t": "組合",
+      "role": "代表",
+      "o": "シトン・ペットラッシー",
+      "ol": "Sithong Phetlatsy",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "2025年の輸出",
+        "アラビカ40コンテナ、ロブスタ6コンテナ"
+       ]
+      ],
+      "d": "2007年に前身が発足した農家所有の組合。有機とフェアトレードの認証を持つ。",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "n": "シヌーク・コーヒー農園",
+      "l": "Sinouk Coffee",
+      "t": "農園",
+      "role": "代表",
+      "o": "シヌーク",
+      "ol": "Sinouk",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "ターテーン村の農園",
+        "パクセーから82km／有機栽培のアラビカ"
+       ]
+      ],
+      "d": "1994年に帰国したシヌークが始めた会社の自社農園。宿泊施設を併設する。",
+      "s": [
+       3,
+       4
+      ]
+     },
+     {
+      "n": "ソムサイ・コーヒー農園",
+      "l": "Somxay Coffee Farm",
+      "t": "農園と精製所",
+      "role": "運営会社",
+      "o": "ソムサイ・チャルーン・ソンスーム・カーンカセート社",
+      "ol": "SOMXAY CHALERN SONGSERM KARNKASED",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "パクソンの産地",
+        "標高1,200m超"
+       ]
+      ],
+      "d": "栽培から精製、輸出まで手がけ、1,000を超える農家と組む。",
+      "s": [
+       5
+      ]
+     },
+     {
+      "n": "サックダー農園",
+      "l": "Sackda Farm",
+      "t": "農園",
+      "role": "農園主",
+      "o": "カムボリスーク・サックダー",
+      "ol": "Khamborisouth (South) Sackda",
+      "p": "",
+      "k": 0,
+      "f": [
+       [
+        "バーン・ラック40の農園",
+        "標高950m／アラビカ2haとロブスタ2ha"
+       ]
+      ],
+      "d": "家族経営の小さな農園で、自家焙煎の喫茶店も営む。",
+      "s": [
+       6
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "th": {
+  "note": "2026年カップ・オブ・エクセレンスの公式結果に載る農園を県ごとに並べたもので、標高は結果表に無い。",
+  "src": [
+   [
+    "Alliance for Coffee Excellence「Thailand 2026」（カップ・オブ・エクセレンス公式結果）",
+    "https://allianceforcoffeeexcellence.org/thailand-2026/"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ナーン県",
+    "la": "Nan",
+    "old": "",
+    "items": [
+     {
+      "n": "コーヒー・ド・モン・バイオ農園",
+      "l": "Coffee De Hmong Bio Farm",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ウィチャイ・カムナードモンコン",
+      "ol": "Wichai Kamnerdmongkhon",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ",
+        "2026年 1位（90.5点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "チン家の農園",
+      "l": "Ching family farm",
+      "t": "農園",
+      "role": "農園主",
+      "o": "チン・セータオ",
+      "ol": "Ching Saethao",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ",
+        "2026年 3位（89.69点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "チェンライ県",
+    "la": "Chiang Rai",
+    "old": "",
+    "items": [
+     {
+      "n": "ナティー・コーヒー農園",
+      "l": "Natee Coffee Estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ナティー・サンティプームサワン",
+      "ol": "Natee Santiphoomsawan",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ブルボン、カティモール",
+        "2026年 2位（89.77点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ドイトゥン開発プロジェクト",
+      "l": "Doi Tung Development Project",
+      "t": "農園",
+      "role": "代表",
+      "o": "タナウィット・ティリントン",
+      "ol": "Tanawit Thirintong",
+      "p": "n",
+      "k": 2,
+      "f": [
+       [
+        "ナチュラル・ガヨ",
+        "2026年 4位（89.54点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "チェンマイ県",
+    "la": "Chiang Mai",
+    "old": "",
+    "items": [
+     {
+      "n": "ソーパ農園",
+      "l": "Sopa’s estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ボンコットササダー・チャイプロム",
+      "ol": "Bongkotsasada Chaiprom",
+      "p": "nh",
+      "k": 2,
+      "f": [
+       [
+        "カティモール（ナチュラル）",
+        "2026年 5位（89.15点）"
+       ],
+       [
+        "カティモール（ハニー）",
+        "2026年 15位（87.62点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "セーンチャイ農園",
+      "l": "Saenchai estate",
+      "t": "農園",
+      "role": "農園主",
+      "o": "セーンチャイ・ジュポー",
+      "ol": "Saenchai Jupo",
+      "p": "h",
+      "k": 2,
+      "f": [
+       [
+        "ハニー・ゲイシャ",
+        "2026年 6位（89.04点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "プライワン農園",
+      "l": "Praiwan farm",
+      "t": "農園",
+      "role": "農園主",
+      "o": "サンチャイ・ポンプライワン",
+      "ol": "Sanchai Pongpraiwan",
+      "p": "w",
+      "k": 2,
+      "f": [
+       [
+        "水洗式・ゲイシャとジャバの混合",
+        "2026年 11位（87.77点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "メーホンソン県",
+    "la": "Mae Hong Son",
+    "old": "",
+    "items": [
+     {
+      "n": "パカカヨ家の農園",
+      "l": "Pakakayo family",
+      "t": "農園",
+      "role": "農園主",
+      "o": "ブーンサック・ユワラッタナポーン",
+      "ol": "Boonsak Yuwarattanapron",
+      "p": "hn",
+      "k": 2,
+      "f": [
+       [
+        "ティピカ（ハニー）",
+        "2026年 7位（88.42点）"
+       ],
+       [
+        "ティピカ（ナチュラル）",
+        "2026年 13位（87.73点）"
+       ]
+      ],
+      "d": "",
+      "s": [
+       1
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "vn": {
+  "note": "アラビカの産地を中心に省ごとに分けており、ロブスタの大産地である中部高原の農園は確かめられず載せていない。",
+  "src": [
+   [
+    "Barista Magazine「K'Ho Coffee Farm and Roastery」（業界誌の訪問記事）",
+    "https://baristamagazine.com/community-at-the-kho-coffee-farm-and-roastery"
+   ],
+   [
+    "Saigoneer「Da Lat, the Unlikely Home of El Salvador's Rare Pacamara Coffee Beans」（2019年の現地報道）",
+    "https://saigoneer.com/eat-drink/eat-drink-categories/saigon-food-culture/15538-da-lat,-the-unlikely-home-of-el-salvador-s-rare-pacamara-coffee-beans"
+   ],
+   [
+    "Nhan Dan「Journey to build the Pun Coffee brand」（ベトナムの新聞）",
+    "https://en.nhandan.vn/journey-to-build-the-pun-coffee-brand-post136642.html"
+   ],
+   [
+    "The Investor「Son La province: bumpy roads but lots of love for arabica coffee」（フックシン社代表の寄稿）",
+    "https://theinvestor.vn/son-la-province-bumpy-roads-but-lots-of-love-for-arabica-coffee-d10199.html"
+   ],
+   [
+    "VOV「Le café arabica de Son La s'impose sur le marché mondial」（ベトナムの声放送・仏語）",
+    "https://vov.vn/fr-CH/economie/le-cafe-arabica-de-son-la-simpose-sur-le-marche-mondial-2474203.vov"
+   ]
+  ],
+  "regions": [
+   {
+    "ja": "ラムドン省",
+    "la": "Lam Dong",
+    "old": "",
+    "items": [
+     {
+      "n": "コホー・コーヒー農園",
+      "l": "K'Ho Coffee",
+      "t": "農園と精製所",
+      "role": "代表",
+      "o": "ロラン・コ・リエン",
+      "ol": "Rolan Co Lieng",
+      "p": "whn",
+      "k": 3,
+      "f": [
+       [
+        "農園の古い木",
+        "アラビカのブルボン"
+       ]
+      ],
+      "d": "コホー族の村で家族と地域が営み、精製と焙煎まで行う。おもに水洗式。",
+      "s": [
+       1
+      ]
+     },
+     {
+      "n": "ソン・パカマラ農園",
+      "l": "Son Pacamara",
+      "t": "農園",
+      "role": "農園主",
+      "o": "グエン・ヴァン・ソン",
+      "ol": "Nguyen Van Son",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ダラットの農園",
+        "パカマラ、ティピカ、ブルボン、ムンドノーボ"
+       ]
+      ],
+      "d": "ダラットでパカマラなどのアラビカを育てる農園（2019年の記事による）。",
+      "s": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "クアンチ省",
+    "la": "Quang Tri",
+    "old": "",
+    "items": [
+     {
+      "n": "プン・コーヒー",
+      "l": "Pun Coffee",
+      "t": "農園と精製所",
+      "role": "代表",
+      "o": "ルオン・ティ・ゴック・チャム",
+      "ol": "Luong Thi Ngoc Tram",
+      "p": "w",
+      "k": 3,
+      "f": [
+       [
+        "ケサンのアラビカ",
+        "2023年 CQIの評価で87.67点"
+       ]
+      ],
+      "d": "2019年に2人で始めたブランドで、ケサンのアラビカを精製する。",
+      "s": [
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "ja": "ソンラ省",
+    "la": "Son La",
+    "old": "",
+    "items": [
+     {
+      "n": "フックシン・ソンラ・アラビカ工場",
+      "l": "Phuc Sinh",
+      "t": "精製所",
+      "role": "代表",
+      "o": "ファン・ミン・トン",
+      "ol": "Phan Minh Thong",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "2018年にマイソン郡で開いたアラビカの工場。2,000を超える農家と組む。",
+      "s": [
+       4,
+       5
+      ]
+     },
+     {
+      "n": "アラタイ・コーヒー協同組合",
+      "l": "Aratay Coffee",
+      "t": "組合",
+      "role": "組合",
+      "o": "アラタイ・コーヒー協同組合",
+      "ol": "Aratay Coffee",
+      "p": "",
+      "k": 0,
+      "f": [],
+      "d": "ムオンチャイン社の組合で、約70haでスペシャルティコーヒーを育てる。",
+      "s": [
+       5
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

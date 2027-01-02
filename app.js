@@ -1,7 +1,5 @@
 if(/[?&]og=/.test(location.search))document.documentElement.classList.add('og');
 const $=s=>document.querySelector(s),P=$('#panel'),qd=new URLSearchParams(location.search).get('d');
-// 農園図（farms.html）に載せている件数
-const FARM={cr:13,gt:10,hn:12,sv:10,br:9};
 const TZ={mx:'America/Mexico_City',gt:'America/Guatemala',sv:'America/El_Salvador',hn:'America/Tegucigalpa',ni:'America/Managua',cr:'America/Costa_Rica',pa:'America/Panama',co:'America/Bogota',ec:'America/Guayaquil',pe:'America/Lima',bo:'America/La_Paz',br:'America/Sao_Paulo',cd:'Africa/Lubumbashi',rw:'Africa/Kigali',bi:'Africa/Bujumbura',jp:'Asia/Tokyo',cn:'Asia/Shanghai',ug:'Africa/Kampala',ye:'Asia/Aden',la:'Asia/Vientiane',th:'Asia/Bangkok',jm:'America/Jamaica',us:'Pacific/Honolulu',et:'Africa/Addis_Ababa',ke:'Africa/Nairobi',tz:'Africa/Dar_es_Salaam',in:'Asia/Kolkata',vn:'Asia/Ho_Chi_Minh',id:'Asia/Jakarta',pg:'Pacific/Port_Moresby'};
 const today=()=>utc(qd||new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(new Date()));
 const md=t=>{const d=new Date(t);return`${d.getUTCMonth()+1}月${d.getUTCDate()}日`},mon=t=>new Date(t).getUTCMonth()+1,ymd=s=>`${s.slice(0,4)}年${+s.slice(4,6)}月${+s.slice(6)}日`,ymd2=s=>`${+s.slice(4,6)}月${+s.slice(6)}日`;
@@ -36,7 +34,7 @@ function list(){cur=SEL=null;loc=false;const g=k=>Object.keys(C).filter(c=>ST[c]
  P.innerHTML=`<div class="sec"><h2>日本の畑を、ものさしに</h2><p>コーヒーは日本でも育っています。沖縄の畑は標高50〜200mほどで、収穫は10月から3月ごろ。1年に取引される量は約4トンです。この日本の畑を基準にすると、ほかの産地のちがいが見えてきます。</p><button class="btn" data-c="jp">日本の産地を見る</button></div>
  <div class="sec"><h2>今日の観測</h2><p>国を選ぶと、実の様子と日本での旬、日本とのちがいを読めます。</p><p class="nt">注意：${NOTE}</p>
  ${h.length?`<h3 class="sub"><i style="background:var(--cherry)"></i>収穫中　摘み取りの進み具合</h3>${hd}<ul>${h.map(row).join('')}</ul>`:''}${w.length?`<h3 class="sub"><i style="background:var(--leaf)"></i>育成中　開花から収穫までの進み具合</h3>${h.length?'':hd}<ul>${w.map(row).join('')}</ul>`:''}</div>
- <div class="sec"><h2>農園と精製所をたどる</h2><p>国から地域へ、地域から農園へ。だれが、どんな精製で作っているかを枝分かれの図で読めます。</p><div class="fm">${Object.keys(FARM).map(c=>`<a class="btn" href="farms.html#${c}">${flag(c)}${C[c].n}</a>`).join('')}</div></div>
+ <div class="sec"><h2>農園と精製所をたどる</h2><p>国から地域へ、地域から農園へ。だれが、どんな精製で作っているかを枝分かれの図で読めます。いまは${Object.keys(FARM).length}カ国、${Object.values(FARM).reduce((a,b)=>a+b,0)}件です。</p><a class="btn" href="farms.html">国を選んで農園図を見る</a></div>
  <div class="sec"><h2>畑の標高をくらべる</h2><p>日本の畑は、世界の産地の中でいちばん低いあたりにあります。</p><figure>${elevAll()}<figcaption><b>図2</b>　畑の標高。青い帯が、日本の畑のある高さ（50〜300m）。右の目印は日本の山${cite('gsi')}。標高は国全体か代表的な産地の値で、範囲の取り方は国ごとに違います。出典は各国のページにあります。</figcaption></figure></div>
  <div class="sec"><h2>世界の収穫暦</h2><p>北と南で季節が逆になるため、世界のどこかでは、いつも収穫が続いています。</p><figure>${cal()}<figcaption><b>図3</b>　30カ国の1年。収穫は例年の目安${cite('merc','naeb')}、日本に多く入る時期は2021〜2025年の輸入量からの予測${cite('mof')}。輸入がほぼ一年中続く国と、量の少ない国には青い線を引いていません。</figcaption></figure></div>
  <div class="sec"><h2>どこまで当たるか</h2><div class="two"><figure>${valid()}<figcaption><b>図4</b>　摘み取りの計算と、報告された実績10件の比較。斜めの線に近いほど当たっています。灰色の帯は、ずれ15ポイント以内${cite('pace','simex','suc')}。</figcaption></figure><div>
