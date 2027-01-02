@@ -18,12 +18,14 @@ async function send(key,text,files=[]){const u=E[key]||'';if(!(E.ALLOW_HOOK?u.st
  for(let i=0;i<4;i++){const b=new FormData();b.append('payload_json',JSON.stringify({content:text,flags:4,allowed_mentions:{parse:[]}}));files.forEach((f,n)=>b.append(`files[${n}]`,new Blob([fs.readFileSync(f)],{type:'image/png'}),path.basename(f)));
   let r;try{r=await fetch(u+'?wait=true',{method:'POST',body:b,signal:AbortSignal.timeout(6e4)})}catch{throw Error(key+' へつながらなかった')}
   if(r.ok)return;if(r.status!=429)throw Error(`${key} への送信が断られた（${r.status}）`);await new Promise(k=>setTimeout(k,1000*Math.min(60,+r.headers.get('retry-after')||2)))}throw Error(key+' が混み合っている')}
+// 2つの送り先が、決めたチャンネル（番号の下4けた）を向いているかを、送る前に確かめる
+async function check(){let bad='';for(const[k,n,z]of[['WEBHOOK_UNEI','運営','8285'],['WEBHOOK_SOCIAL','ソーシャル','2784']]){let c='';try{const r=await fetch(E[k],{signal:AbortSignal.timeout(3e4)});if(r.ok)c=String((await r.json()).channel_id||'')}catch{}const ok=c.endsWith(z)&&c.length>9;console.log(`${n}：${ok?'正しいチャンネル':c?'別のチャンネルを向いている':'確かめられない'}`);if(!ok)bad+=n+' '}if(bad)throw Error('送り先がちがう：'+bad)}
 const unei=async(t,f)=>{if(!E.WEBHOOK_UNEI)return console.log('運営への知らせ先が未設定');try{await send('WEBHOOK_UNEI',t,f)}catch(e){console.log('運営へ知らせられなかった：'+e.message)}};
 async function run(mode,dir){
  if(mode=='make'){const s=wed();const W=read(dir+'/week.json',[]);if([0,1,2,3,4,5,6].every(i=>W.some(w=>w.date==iso(Date.parse(s)+i*DAY)&&w.made>=iso(Date.parse(s)-DAY))))return console.log(s+' からの分はできている');const a=build(dir,s),n=Object.values(HOT).filter(h=>h[1]>=s).length;
   return unei(`**産地観測図　1週間分ができました**\n${a.map(w=>`${+w.date.slice(5,7)}/${+w.date.slice(8)}　${C[w.c].n}`).join('\n')}\n直したい日がなければ、そのままで大丈夫です。\n-# 使える「産地の知らせ」は残り${n}件`,a.map(w=>path.join(dir,w.image)))}
  const today=iso(jst());
- if(mode=='test'){const w=read(dir+'/week.json',[])[0];if(!w)throw Error('まだ1週間分ができていない');return send('WEBHOOK_UNEI','【テスト送信】\n'+w.text,[path.join(dir,w.image)])}
+ if(mode=='test'){if(!E.ALLOW_HOOK)await check();const w=read(dir+'/week.json',[])[0];if(!w)throw Error('まだ1週間分ができていない');return send('WEBHOOK_UNEI','【テスト送信】\n'+w.text,[path.join(dir,w.image)])}
  if(mode!='daily')throw Error('使い方が違う');
  const S=dir+'/sent.json',sent=read(S,{});if(sent[today])return console.log(today+' は送ってある');if(E.LIVE!='1')return console.log('本番のスイッチが入っていないので送らない');if(E.FROM&&today<E.FROM)return console.log(E.FROM+' から始める');
  let w=read(dir+'/week.json',[]).find(w=>w.date==today);if(!w){build(dir,today);w=read(dir+'/week.json').find(w=>w.date==today)}
