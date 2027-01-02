@@ -9,7 +9,7 @@ on:
     - cron: '42 23 * * *'    # 8:42 最後の確かめ
   workflow_dispatch:
     inputs:
-      mode: {description: 何をするか, type: choice, options: [test, make, daily], default: test}
+      mode: {description: 何をするか, type: choice, options: [test, make, daily, notice], default: test}
 permissions: {contents: write}
 concurrency: {group: post, cancel-in-progress: false}
 jobs:
@@ -28,6 +28,7 @@ jobs:
           WEBHOOK_SOCIAL: ${{ secrets.WEBHOOK_SOCIAL }}
           WEBHOOK_UNEI: ${{ secrets.WEBHOOK_UNEI }}
           LIVE: ${{ vars.LIVE }}
+          FARM: ${{ vars.FARM }}
           FROM: ${{ vars.START_DATE }}
         run: node scripts/post_job.js "$MODE" .posts
       - name: 送った記録を残す
