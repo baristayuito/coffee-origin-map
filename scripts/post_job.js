@@ -36,4 +36,4 @@ async function run(mode,dir){
  let w=read(dir+'/week.json',[]).find(w=>w.date==today);if(!w){build(dir,today);w=read(dir+'/week.json').find(w=>w.date==today)}
  const F=dir+'/farm_sent.json',used=read(F,{}),f=E.FARM=='1'&&farm(w.c,used);await send('WEBHOOK_SOCIAL',w.text+(f?'\n\n'+f.text:''),[path.join(dir,w.image)]);sent[today]=w.c;write(S,sent);if(f){used[today]=f.id;write(F,used)}console.log(today+' '+w.c+' を送った')}
 const[,,mode,dir]=process.argv;run(mode,dir).catch(async e=>{console.log('失敗：'+e.message);
- if(mode!='test'&&(mode=='make'||new Date(jst()).getUTCHours()>=8))await unei(mode=='make'?`産地観測図：1週間分が作れませんでした（${e.message}）。あとでもう一度試します。`:`産地観測図：今日の分をまだ送れていません（${e.message}）。`);process.exitCode=1});
+ if(mode=='make'||mode=='daily'&&new Date(jst()).getUTCHours()>=8)await unei(mode=='make'?`産地観測図：1週間分が作れませんでした（${e.message}）。あとでもう一度試します。`:`産地観測図：今日の分をまだ送れていません（${e.message}）。`);process.exitCode=1});
