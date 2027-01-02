@@ -1,0 +1,9 @@
+// 産地観測隊メーター。同じ端末で30分以内に開き直した分は足さない
+(()=>{const URL_='https://script.google.com/macros/s/AKfycbyMZmd2C3UKEIbFNgqPsVtIlP7HSoTT6_Y9q4jtrc55dTLLGtapySyvSQE0_G2oBDwr/exec',HOST='baristayuito.github.io',K='meter-last',q=new URLSearchParams(location.search),test=location.hostname=='127.0.0.1'&&q.get('meter'),url=test||URL_,el=document.getElementById('crew');
+if(!url||!el)return;el.hidden=false;
+const GOAL=n=>{const g=[0,100,300,500];for(let k=1e3;g.at(-1)<=n;k*=10)g.push(k,k*2,k*3,k*5);const i=g.findIndex(x=>x>n);return[g[i-1],g[i]]},f=n=>n.toLocaleString('ja-JP');
+const draw=({total:n,today:d})=>{if(!Number.isFinite(n)||!Number.isFinite(d))throw 0;const[a,b]=GOAL(n),X=v=>10+540*(v-a)/(b-a),x=X(n).toFixed(1);let k='';for(let i=0;i<=20;i++){const v=10+27*i;k+=`<line x1="${v}" x2="${v}" y1="${i%10?26:16}" y2="40"/>`}
+ el.querySelector('.v').innerHTML=`<p class="n"><b>${f(n)}</b>回<small>きょう ${f(d)}回</small></p><svg class="mt" viewBox="0 0 560 68" aria-hidden="true"><rect x="10" y="40" width="540" height="4" fill="#38505a"/><rect x="10" y="40" width="${(x-10).toFixed(1)}" height="4" fill="#e0664c"/><g stroke="#9fb6bd">${k}</g><path d="M${x} 44l-7-34h14z" fill="#e0664c"/><text x="10" y="62">${f(a)}</text><text x="280" y="62" text-anchor="middle">${f((a+b)/2)}</text><text x="550" y="62" text-anchor="end">${f(b)}</text></svg><p class="g">次の目標 ${f(b)}回まで、あと${f(b-n)}回</p>`};
+let last=0;try{last=+localStorage.getItem(K)||0}catch{}
+const add=(test||location.hostname==HOST&&!navigator.webdriver)&&!q.has('nocount')&&!(Date.now()-last<18e5&&Date.now()>=last);
+fetch(url,{method:add?'POST':'GET',signal:AbortSignal.timeout(2e4)}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(o=>{draw(o);if(add)try{localStorage.setItem(K,Date.now())}catch{}}).catch(()=>{el.querySelector('.v').innerHTML='<p class="g">いま数を読み込めません。地図はそのまま使えます。</p>'})})();
