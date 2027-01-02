@@ -1,5 +1,5 @@
 // 要望の掲示板。よくある質問の下に置く。画面が描き直されても、書きかけの文を失わないよう同じ部品を使い回す
-const wishMount=(()=>{const URL_='',test=location.hostname=='127.0.0.1'&&new URLSearchParams(location.search).get('wish'),url=test||URL_;if(!url)return()=>{};
+const wishMount=(()=>{const URL_='https://script.google.com/macros/s/AKfycbwyFIAaZSdfMyJnes0Uj6Vdg787lZVV2jvPhA0VIkla8fQ72rIzByH1uqHYY-6LJII/exec',test=location.hostname=='127.0.0.1'&&new URLSearchParams(location.search).get('wish'),url=test||URL_;if(!url)return()=>{};
 const el=document.createElement('div');el.className='wish';el.innerHTML=`<h3>こんな機能がほしい</h3><p>この地図に足してほしいものを、気軽に書いてください。ログインはいりません。</p>
 <form novalidate><label for="wt">ほしい機能</label><textarea id="wt" rows="3" maxlength="200" aria-describedby="wh wm"></textarea><div class="wf"><div><label for="wn">呼び名（書かなくても大丈夫）</label><input id="wn" maxlength="20" autocomplete="off"></div><button type="submit">送る</button></div><input class="wz" name="w" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="nt" id="wh">200字まで。送るとすぐに載り、だれでも読めます。本名や連絡先は書かないでください。困る書き込みは、研究所が消すことがあります。</p><p class="wm" id="wm" role="status"></p></form><ul class="wl"></ul>`;
 const q=s=>el.querySelector(s),say=(t,bad)=>{q('.wm').textContent=t;q('.wm').classList.toggle('bad',!!bad)},mk=(p,g,c,t)=>{const e=document.createElement(g);if(c)e.className=c;e.textContent=t;p.append(e)};
